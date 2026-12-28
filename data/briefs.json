@@ -1,0 +1,804 @@
+[
+ {
+  "headline": "CMS's January 2027 Part B payment limits (3Q26 ASP) show standard 10% IVIG flat to −1.6% vs October, so the aggressive IVIG rebating ADMA described in November has not reached ASP; the declines sit in newer entrants and two SCIG brands (−4% to −5%).",
+  "id": "2026-12-28",
+  "items": [
+   {
+    "date": "2026-12-22",
+    "doc": "January 2027 Medicare Part B Payment Limit File (3Q26 ASP), effective Jan 1–Mar 31, 2027; CMS final file listed 12/22/2026 (file version 121826), compared with the October 2026 file (2Q26 ASP)",
+    "label": "Final",
+    "links": [
+     {
+      "t": "CMS ASP pricing files page (January 2027 file listed 12/22/2026)",
+      "u": "https://www.cms.gov/medicare/payment/part-b-drugs/asp-pricing-files"
+     },
+     {
+      "t": "CMS January 2027 Medicare Part B Payment Limit Files (zip)",
+      "u": "https://www.cms.gov/files/zip/january-2027-medicare-part-b-payment-limit-files-12-22-2026-final-file.zip"
+     },
+     {
+      "t": "CMS October 2026 Medicare Part B Payment Limit Files (zip)",
+      "u": "https://www.cms.gov/files/zip/october-2026-medicare-part-b-payment-limit-files-final.zip"
+     },
+     {
+      "t": "42 CFR 414.804, 12-month rolling estimate of lagged price concessions",
+      "u": "https://www.law.cornell.edu/cfr/text/42/414.804"
+     },
+     {
+      "t": "CMS Medicare Inflation Rebate Program (reduced Part B coinsurance)",
+      "u": "https://www.cms.gov/inflation-reduction-act-and-medicare/inflation-rebates-medicare"
+     },
+     {
+      "t": "ADMA Q3 2026 results release (Nov 4, 2026)",
+      "u": "https://finviz.com/news/415883/adma-biologics-reports-third-quarter-2026-financial-results-and-provides-business-update"
+     }
+    ],
+    "now": "January limits vs October. Incumbent 10% IVIG: Privigen $48.893 (−0.1%), Gamunex-C $47.778 (−0.5%), Gammagard Liquid/ERC $49.441 (−0.1%), Octagam $46.538 (−1.3%), Panzyga $69.105 (−1.6%), Bivigam $80.277 (−0.6%); simple average −0.7%. Gammaplex +5.7%, Alyglo +4.2%, Asceniv +1.7%. Newer entrants: Yimmugo −4.7%, Qivigy −4.0%. SCIG: HyQvia −4.5%, Cutaquig −4.9%, Xembify +1.2%, Cuvitru +1.9%, Hizentra +2.2%. Cuvitru now carries an inflation-adjusted coinsurance of 19.788%; Hizentra's fell to 18.979% from 19.344% in October. FcRn and C5 codes moved within ±1.2% (Vyvgart −0.1%, Vyvgart Hytrulo −0.4%, Imaavy +1.2%, Rystiggo +1.1%, Soliris −0.7%, Ultomiris −0.2%). The Nov 11 brief was wrong: the market-wide IVIG net-price drop it expected did not appear. Its reasoning failed twice. It read one manufacturer's revenue drop as market price evidence, when ADMA said it was not matching the discounts; Bivigam's own ASP fell only 0.6%, so this looks like share loss, not price. It also expected one quarter to show the drop, but ASP estimates lagged rebates with a 12-month rolling ratio, which spreads a new discount over several files.",
+    "prior": "The Nov 11 brief reported ADMA's claim of aggressive competitor rebating in standard IVIG and said it should show in the January 2027 ASP file, which reflects Q3 2026 sales. October limits per 500 mg: Privigen $48.963, Gamunex-C $48.022, Gammagard $49.495, Octagam $47.133, Panzyga $70.25, Bivigam $80.791.",
+    "status": "In force Jan 1–Mar 31, 2027 (CMS may restate). What would change it: the April 2027 file (4Q26 ASP), where lagged rebates would start to show, and ADMA's Q4 results.",
+    "title": "January 2027 payment limits: standard IVIG flat, discounting only in entrants and HyQvia/Cutaquig; correction to the Nov 11 ADMA call",
+    "why": "Price: Medicare FFS reimbursement for incumbent IVIG at ASP+6% is unchanged in Q1 2027 within 2%, so Q1 Medicare payment moves only through the 340B change (ASP−28% in non-exempt 340B HOPDs from Jan 1), not through ASP. Channel: the visible discounting is entrants buying share (Yimmugo, Qivigy) and HyQvia/Cutaquig in home and SCIG. Open question: which accounts those deals reach (specialty pharmacy, home infusion or GPO). Inflation-adjusted coinsurance on Hizentra and Cuvitru means their Part B payment has risen faster than inflation: the manufacturers owe Part B inflation rebates and beneficiaries pay less than 20%. That is a cost to CSL and Takeda; provider reimbursement does not change."
+   }
+  ],
+  "quiet": false,
+  "runDate": "2026-12-28",
+  "watchlist": [
+   {
+    "item": "OPPS 340B rate of ASP−28%",
+    "note": "Final. No hospital suit found as of Dec 28. 340B Health has said hospitals cannot sue until the cut takes effect, so expect a suit after Jan 1.",
+    "status": "final",
+    "u": "https://www.cov.com/en/news-and-insights/insights/2026/11/cms-finalizes-significant-reduction-in-medicare-payments-for-340b-acquired-drugs-and-meaningful-policy-changes-for-the-medicare-inflation-rebate-programs",
+    "when": "Jan 1, 2027"
+   },
+   {
+    "item": "April 2027 Part B payment limit file (4Q26 ASP)",
+    "note": "January showed incumbent IVIG flat (−0.7% on average) and entrants and HyQvia/Cutaquig down 4–5%. Watch whether incumbent IVIG ASPs start to fall as lagged rebates roll into the 12-month ratio.",
+    "status": "pending",
+    "u": "https://www.cms.gov/medicare/payment/part-b-drugs/asp-pricing-files",
+    "when": "Late Mar 2027"
+   },
+   {
+    "item": "340B rebate pilot",
+    "note": "MFP drugs only (18 drugs, 21 counting extended-release forms), so no Ig. AHA filed its reply in support of the emergency motion in the First Circuit on Dec 23; no ruling found as of Dec 28. A Senate bill to delay the pilot is pending. Ig is exposed only if the pilot widens beyond MFP drugs.",
+    "status": "litigated",
+    "u": "https://www.aha.org/340b-drug-pricing-program",
+    "when": "Jan 1, 2027"
+   },
+   {
+    "item": "GLOBE model (Part B international reference pricing)",
+    "note": "Final. Plasma-derived and orphan-only drugs are excluded. Confirm FcRn/C5 are out when CMS names in-scope drugs.",
+    "status": "final",
+    "u": "https://www.goodwinlaw.com/en/insights/publications/2026/10/alerts-lifesciences-hltc-globe-mfn-drug-pricing-model-medicare-part-b-finalized-scaled-down-by-cms",
+    "when": "Reporting Jan 1, 2027; performance Apr 1, 2027"
+   },
+   {
+    "item": "Klygefa and Livsayis pricing and coding",
+    "note": "Livsayis list price $410,000/yr; no permanent code in the January 2027 payment limit file, so still J3490. Klygefa price still undisclosed. Watch Klygefa WAC and benefit placement, and a Livsayis J-code or pass-through.",
+    "status": "pending",
+    "u": "https://buyandbill.com/livsayis/",
+    "when": "Launch, timing not disclosed"
+   },
+   {
+    "item": "Empasiprubart in MMN: full EMPASSION data and filing timing",
+    "note": "Topline beat IVIg on Dec 2. Watch full data and BLA timing; EMVIGORATE (CIDP vs IVIg) is due 2H 2027.",
+    "status": "pending",
+    "u": "https://www.globenewswire.com/news-release/2026/12/02/3413643/0/en/argenx-announces-positive-topline-results-from-phase-3-empassion-study-of-empasiprubart-in-multifocal-motor-neuropathy.html",
+    "when": "Not disclosed"
+   },
+   {
+    "item": "Claseprubart MMN Phase 3 vs IVIg: start and design",
+    "note": "300 mg SC Q2W vs IVIg. Watch whether the primary endpoint is superiority or non-inferiority.",
+    "status": "pending",
+    "u": "https://dianthustx.gcs-web.com/news-releases/news-release-details/dianthus-therapeutics-announces-positive-data-claseprubart-phase",
+    "when": "2027"
+   },
+   {
+    "item": "Imlifidase (kidney transplant desensitization) resubmission",
+    "note": "CRL Dec 18 for third-party CGMP deficiencies, no clinical issues. Watch the Type A meeting, the contract manufacturer's reinspection and the resubmission class.",
+    "status": "pending",
+    "u": "https://www.inderes.fi/en/releases/hansa-biopharma-ab-hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients",
+    "when": "Not disclosed"
+   },
+   {
+    "item": "Tanruprubart (GBS): US BLA and EU CHMP opinion",
+    "note": "BLA slipped from Q4 2026 (announced Dec 10).",
+    "status": "pending",
+    "u": "https://finviz.com/news/432605/annexon-announces-positive-regulatory-developments-with-european-chmp-and-us-fda-for-tanruprubart-in-guillain-barre-syndrome",
+    "when": "BLA Q1 2027; CHMP Jan 2027"
+   },
+   {
+    "item": "Vyvgart pediatric gMG PDUFA; Vyvgart Hytrulo IMNM sBLA",
+    "note": "IMNM sBLA not announced as of Dec 28; the guidance window closes Dec 31.",
+    "status": "pending",
+    "u": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "when": "Feb 2027; by YE 2026"
+   },
+   {
+    "item": "Miv-cel (SPS) FDA decision",
+    "note": "BLA accepted with Priority Review (Dec 15). It would be the first approved SPS therapy; IVIg is used for SPS maintenance.",
+    "status": "pending",
+    "u": "https://finviz.com/news/433661/kyverna-therapeutics-announces-fda-acceptance-and-priority-review-of-bla-for-miv-cel-in-stiff-person-syndrome",
+    "when": "Jun 15, 2027"
+   },
+   {
+    "item": "Satralizumab (MOGAD) FDA decision",
+    "note": "No decision as of Dec 28. Would be the first approved MOGAD therapy; IVIg is used off-label for maintenance.",
+    "status": "pending",
+    "u": "https://www.roche.com/media/releases/med-cor-2026-09-10",
+    "when": "Jan 10, 2027"
+   },
+   {
+    "item": "CY2028 MA and Part D proposed rule (CMS-2026-3533)",
+    "note": "Proposed. Nothing Ig-specific. Watch the final for UM or specialty-tier changes that reach SCIG.",
+    "status": "proposed",
+    "u": "https://www.hklaw.com/en/insights/publications/2026/11/cms-proposes-sweeping-medicare-advantage",
+    "when": "Comments due Jan 19, 2027"
+   }
+  ],
+  "window": {
+   "end": "2026-12-28",
+   "start": "2026-12-22"
+  }
+ },
+ {
+  "headline": "FDA issued a complete response letter for imlifidase on Dec 18 over a third-party plant's manufacturing deficiencies, so the first non-Ig option for desensitizing highly sensitized kidney transplant candidates will not reach the US market in early 2027.",
+  "id": "2026-12-21",
+  "items": [
+   {
+    "date": "2026-12-18",
+    "doc": "Hansa Biopharma regulatory release, Dec 18, 2026 (BLA for imlifidase; PDUFA was Dec 19, 2026)",
+    "label": "Company disclosure",
+    "links": [
+     {
+      "t": "Hansa Biopharma regulatory release: CRL for imlifidase (Dec 18, 2026)",
+      "u": "https://www.inderes.fi/en/releases/hansa-biopharma-ab-hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients"
+     },
+     {
+      "t": "BioStock: manufacturing issues block Hansa's US approval (Dec 2026)",
+      "u": "https://biostock.se/en/2026/12/manufacturing-issues-block-hansas-us-approval/"
+     },
+     {
+      "t": "Patient Daily: William Blair on warning-letter risk (Dec 9, 2026)",
+      "u": "https://patientdaily.com/fda-warning-letter-raises-risk-to-hansa-s-imlifidase-approval-analysts-say"
+     },
+     {
+      "t": "Hansa PR: PDUFA date set for Dec 19, 2026; 10–15% of waitlist highly sensitized (Mar 4, 2026)",
+      "u": "https://news.cision.com/hansa-biopharma-ab/r/pdufa-action-date-for-hansa-biopharma-s-imlifidase-bla-set-for-december-19--2026,c4317024"
+     }
+    ],
+    "now": "FDA issued a CRL on Dec 18, saying it is 'unable to approve the BLA in its present form' because of CGMP deficiencies at a third-party manufacturing facility. Hansa says FDA found no deficiencies in the clinical safety or efficacy data and asked for no new studies. Hansa will request a Type A meeting; it gives no resubmission date.",
+    "prior": "PDUFA Dec 19, 2026 for desensitization of highly sensitized adult kidney transplant candidates with a positive crossmatch against a deceased donor. William Blair flagged a 'meaningful risk' on Dec 9 because of an FDA warning letter to Hansa's European supplier.",
+    "status": "In force for this review cycle (CRL). What would change it: the Type A meeting outcome, an FDA reinspection of the contract manufacturer, and the resubmission class and date.",
+    "title": "FDA rejects imlifidase (kidney transplant desensitization) over third-party manufacturing deficiencies",
+    "why": "Covered lives: highly sensitized patients are about 10–15% of the kidney waitlist (Hansa), and the label sought is narrower still (deceased-donor, positive crossmatch). For them, IVIG (with rituximab or plasma exchange) stays the only US desensitization route through at least most of 2027. Channel: that IVIG is given at transplant centers, mostly hospital outpatient before transplant (Medicare: OPPS at ASP+6%, or ASP−28% in non-exempt 340B hospitals from Jan 1, 2027), and bundled into the DRG once inpatient. Price: no direct change to Ig. Timing (our inference, not company guidance): a resubmission after the Type A meeting plus a 2- or 6-month review puts a US decision in mid-to-late 2027 at the earliest, so remove imlifidase from any 2027 desensitization-volume haircut."
+   },
+   {
+    "date": "2026-12-10",
+    "doc": "Annexon press release, Dec 10, 2026",
+    "label": "Company disclosure",
+    "links": [
+     {
+      "t": "Annexon PR: CHMP and FDA update (Dec 10, 2026)",
+      "u": "https://finviz.com/news/432605/annexon-announces-positive-regulatory-developments-with-european-chmp-and-us-fda-for-tanruprubart-in-guillain-barre-syndrome"
+     }
+    ],
+    "now": "After an FDA meeting, Annexon now targets the BLA for Q1 2027. In the EU, it completed an oral explanation to the CHMP and expects a final opinion in January 2027. The Dec 14 brief was wrong: it searched for a submission announcement and missed the Dec 10 release that moved the guidance.",
+    "prior": "Annexon reaffirmed a Q4 2026 BLA on Nov 9. The Dec 14 brief listed it as 'guided to Q4 2026; not announced as of Dec 14'.",
+    "status": "Company guidance. What would change it: the actual BLA submission and FDA filing decision (priority or standard), and the CHMP opinion in January.",
+    "title": "Correction: tanruprubart (GBS) US BLA slipped to Q1 2027; CHMP opinion due January 2027",
+    "why": "Channel: acute GBS IVIG is mostly inpatient, so it is paid inside the hospital DRG (acquisition cost matters, ASP does not). Timing (our inference): a Q1 2027 filing with priority review puts a US decision around late 2027, or 2028 under standard review, so there is no 2027 US volume effect on acute IVIG. The EU opinion in January is the first read on how regulators weigh the single-infusion anti-C1q approach against IVIG."
+   }
+  ],
+  "quiet": false,
+  "runDate": "2026-12-21",
+  "watchlist": [
+   {
+    "item": "OPPS 340B rate of ASP−28%",
+    "note": "Final. No hospital suit found as of Dec 21. 340B Health has said hospitals cannot sue until the cut takes effect, so expect a suit after Jan 1.",
+    "status": "final",
+    "u": "https://www.cov.com/en/news-and-insights/insights/2026/11/cms-finalizes-significant-reduction-in-medicare-payments-for-340b-acquired-drugs-and-meaningful-policy-changes-for-the-medicare-inflation-rebate-programs",
+    "when": "Jan 1, 2027"
+   },
+   {
+    "item": "January 2027 Part B payment limit file (Q3 2026 sales)",
+    "note": "Posted by CMS on Dec 16 as final. Not yet reviewed: compare the IVIG J-codes (J1459, J1556, J1557, J1561, J1566, J1568, J1569, J1576) with October 2026 for the discounting ADMA described.",
+    "status": "final",
+    "u": "https://www.cms.gov/medicare/payment/part-b-drugs/asp-pricing-files",
+    "when": "Effective Jan 1, 2027"
+   },
+   {
+    "item": "340B rebate pilot",
+    "note": "MFP drugs only, so no Ig today. D. Me. again refused to block the pilot pending appeal; AHA filed an emergency motion in the First Circuit on Dec 18. The government's answer to the complaint is due Dec 28. Ig is exposed only if the pilot widens beyond MFP drugs.",
+    "status": "litigated",
+    "u": "https://www.aha.org/news/headline/2026-12-18-aha-hospitals-seek-appeals-court-intervention-halt-340b-rebate-model",
+    "when": "Jan 1, 2027"
+   },
+   {
+    "item": "GLOBE model (Part B international reference pricing)",
+    "note": "Final. Plasma-derived and orphan-only drugs are excluded. Confirm FcRn/C5 are out when CMS names in-scope drugs.",
+    "status": "final",
+    "u": "https://www.goodwinlaw.com/en/insights/publications/2026/10/alerts-lifesciences-hltc-globe-mfn-drug-pricing-model-medicare-part-b-finalized-scaled-down-by-cms",
+    "when": "Reporting Jan 1, 2027; performance Apr 1, 2027"
+   },
+   {
+    "item": "Klygefa and Livsayis pricing and coding",
+    "note": "Livsayis list price $410,000/yr; billed under miscellaneous J3490 until CMS assigns a permanent code. Klygefa price still undisclosed. Watch Klygefa WAC and benefit placement, and a Livsayis J-code or pass-through.",
+    "status": "pending",
+    "u": "https://buyandbill.com/livsayis/",
+    "when": "Launch, timing not disclosed"
+   },
+   {
+    "item": "Empasiprubart in MMN: full EMPASSION data and filing timing",
+    "note": "Topline beat IVIg on Dec 2. Watch full data and BLA timing; EMVIGORATE (CIDP vs IVIg) is due 2H 2027.",
+    "status": "pending",
+    "u": "https://www.globenewswire.com/news-release/2026/12/02/3413643/0/en/argenx-announces-positive-topline-results-from-phase-3-empassion-study-of-empasiprubart-in-multifocal-motor-neuropathy.html",
+    "when": "Not disclosed"
+   },
+   {
+    "item": "Claseprubart MMN Phase 3 vs IVIg: start and design",
+    "note": "300 mg SC Q2W vs IVIg. Watch whether the primary endpoint is superiority or non-inferiority.",
+    "status": "pending",
+    "u": "https://dianthustx.gcs-web.com/news-releases/news-release-details/dianthus-therapeutics-announces-positive-data-claseprubart-phase",
+    "when": "2027"
+   },
+   {
+    "item": "Imlifidase (kidney transplant desensitization) resubmission",
+    "note": "CRL Dec 18 for third-party CGMP deficiencies, no clinical issues. Watch the Type A meeting, the contract manufacturer's reinspection, and the resubmission class.",
+    "status": "pending",
+    "u": "https://www.inderes.fi/en/releases/hansa-biopharma-ab-hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients",
+    "when": "Not disclosed"
+   },
+   {
+    "item": "Tanruprubart (GBS): US BLA and EU CHMP opinion",
+    "note": "BLA slipped from Q4 2026 (announced Dec 10).",
+    "status": "pending",
+    "u": "https://finviz.com/news/432605/annexon-announces-positive-regulatory-developments-with-european-chmp-and-us-fda-for-tanruprubart-in-guillain-barre-syndrome",
+    "when": "BLA Q1 2027; CHMP Jan 2027"
+   },
+   {
+    "item": "Vyvgart pediatric gMG PDUFA; Vyvgart Hytrulo IMNM sBLA",
+    "note": "IMNM sBLA not announced as of Dec 21.",
+    "status": "pending",
+    "u": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "when": "Feb 2027; by YE 2026"
+   },
+   {
+    "item": "Miv-cel (SPS) FDA decision",
+    "note": "BLA accepted with Priority Review (announced Dec 15). Would be the first approved SPS therapy and first CAR-T in autoimmunity; IVIg is used for SPS maintenance.",
+    "status": "pending",
+    "u": "https://finviz.com/news/433661/kyverna-therapeutics-announces-fda-acceptance-and-priority-review-of-bla-for-miv-cel-in-stiff-person-syndrome",
+    "when": "Jun 15, 2027"
+   },
+   {
+    "item": "Satralizumab (MOGAD) FDA decision",
+    "note": "Would be the first approved MOGAD therapy; IVIg is used off-label for maintenance.",
+    "status": "pending",
+    "u": "https://www.roche.com/media/releases/med-cor-2026-09-10",
+    "when": "Jan 10, 2027"
+   },
+   {
+    "item": "CY2028 MA and Part D proposed rule (CMS-2026-3533)",
+    "note": "Proposed. Nothing Ig-specific. Watch the final for UM or specialty-tier changes that reach SCIG.",
+    "status": "proposed",
+    "u": "https://www.hklaw.com/en/insights/publications/2026/11/cms-proposes-sweeping-medicare-advantage",
+    "when": "Comments due Jan 19, 2027"
+   }
+  ],
+  "window": {
+   "end": "2026-12-21",
+   "start": "2026-12-15"
+  }
+ },
+ {
+  "headline": "Dianthus's subcutaneous C1s inhibitor claseprubart beat placebo in its Phase 2 MMN trial and goes to a head-to-head Phase 3 against IVIg in 2027. MMN now has two complement drugs lined up against IVIg, its only approved therapy.",
+  "id": "2026-12-14",
+  "items": [
+   {
+    "date": "2026-12-09",
+    "doc": "Dianthus press release, MoMeNtum Ph2 (NCT06537999), n=46",
+    "label": "Company disclosure",
+    "links": [
+     {
+      "t": "Dianthus press release, Dec 9, 2026",
+      "u": "https://dianthustx.gcs-web.com/news-releases/news-release-details/dianthus-therapeutics-announces-positive-data-claseprubart-phase"
+     },
+     {
+      "t": "NeurologyLive, Dec 10, 2026",
+      "u": "https://www.neurologylive.com/view/claseprubart-improves-grip-strength-reduces-clinical-deterioration-phase-2-momentum-trial-multifocal-motor-neuropathy"
+     }
+    ],
+    "now": "Grip strength +20.7 kPa (300 mg) and +27.1 kPa (600 mg) over placebo, both p<0.0001. Clinical deterioration 0/15 and 1/16 vs 9/15 on placebo. Dosed SC every 2 weeks. Phase 3 vs IVIg at 300 mg SC Q2W to start in 2027.",
+    "prior": "MoMeNtum topline expected Dec 2026. Empasiprubart (argenx, IV q4w) was the only complement agent with positive data vs IVIg in MMN (EMPASSION, Dec 2).",
+    "status": "Company disclosure of placebo-controlled Phase 2 topline; not compared against IVIg. What would change it: Phase 3 design and start, and whether superiority or non-inferiority vs IVIg is the primary endpoint (company says superiority is under consideration).",
+    "title": "Claseprubart (anti-C1s, SC) positive in Phase 2 MMN; Phase 3 head-to-head vs IVIg in 2027",
+    "why": "MMN is IVIg-only in the US today, mostly Part B and 340B hospital-outpatient infusions. A self-injected SC biologic would bill through the pharmacy benefit and specialty pharmacy, not Part B buy-and-bill. That puts a second, channel-shifting competitor on MMN IVIg volume behind empasiprubart. Timing is the constraint: a Phase 3 starting in 2027 puts a US launch at around 2029 or later (our estimate; the company gives no filing date)."
+   }
+  ],
+  "quiet": false,
+  "runDate": "2026-12-14",
+  "watchlist": [
+   {
+    "item": "OPPS 340B rate of ASP−28%",
+    "note": "Final. No suit found as of Dec 14. 340B Health has said hospitals cannot sue until the cut takes effect, so expect a suit after Jan 1.",
+    "status": "final",
+    "u": "https://www.cov.com/en/news-and-insights/insights/2026/11/cms-finalizes-significant-reduction-in-medicare-payments-for-340b-acquired-drugs-and-meaningful-policy-changes-for-the-medicare-inflation-rebate-programs",
+    "when": "Jan 1, 2027"
+   },
+   {
+    "item": "January 2027 ASP file (Q3 2026 sales)",
+    "note": "CMS transmittal R13958CP sets the Jan 2027 file effective Jan 1 (implementation Jan 4). Not confirmed posted as of Dec 14. Check standard IVIG ASPs for the discounting ADMA described.",
+    "status": "pending",
+    "u": "https://www.cms.gov/medicare/payment/part-b-drugs/asp-pricing-files",
+    "when": "Late Dec 2026"
+   },
+   {
+    "item": "340B rebate pilot",
+    "note": "MFP drugs only, so no Ig today. AHA filed its notice of appeal Dec 7 and moved for an injunction or postponement pending appeal. No First Circuit ruling found as of Dec 14. Ig is exposed only if the pilot widens beyond MFP drugs.",
+    "status": "litigated",
+    "u": "https://www.bakerlaw.com/insights/federal-court-denies-request-to-block-340b-rebate-pilot-program/",
+    "when": "Jan 1, 2027"
+   },
+   {
+    "item": "GLOBE model (Part B international reference pricing)",
+    "note": "Final. Plasma-derived and orphan-only drugs are excluded. Confirm FcRn/C5 are out when CMS names in-scope drugs.",
+    "status": "final",
+    "u": "https://www.goodwinlaw.com/en/insights/publications/2026/10/alerts-lifesciences-hltc-globe-mfn-drug-pricing-model-medicare-part-b-finalized-scaled-down-by-cms",
+    "when": "Reporting Jan 1, 2027; performance Apr 1, 2027"
+   },
+   {
+    "item": "Klygefa and Livsayis pricing and coding",
+    "note": "Livsayis list price $410,000/yr. Klygefa (NDC listed Nov 13) price still undisclosed. Watch Klygefa WAC and benefit placement, and a Livsayis J-code or pass-through.",
+    "status": "pending",
+    "u": "https://www.biopharmadive.com/news/regeneron-fda-approve-cemdisiran-livsayis-myasthenia-gravis-alnylam/875160/",
+    "when": "Launch, timing not disclosed"
+   },
+   {
+    "item": "Empasiprubart in MMN: full EMPASSION data and filing timing",
+    "note": "Topline beat IVIg on Dec 2. Now competing with claseprubart (SC Q2W, Phase 3 vs IVIg from 2027). Watch full data and BLA timing; EMVIGORATE (CIDP vs IVIg) is due 2H 2027.",
+    "status": "pending",
+    "u": "https://www.globenewswire.com/news-release/2026/12/02/3413643/0/en/argenx-announces-positive-topline-results-from-phase-3-empassion-study-of-empasiprubart-in-multifocal-motor-neuropathy.html",
+    "when": "Not disclosed"
+   },
+   {
+    "item": "Claseprubart MMN Phase 3 vs IVIg: start and design",
+    "note": "300 mg SC Q2W vs IVIg. Watch whether the primary endpoint is superiority or non-inferiority.",
+    "status": "pending",
+    "u": "https://dianthustx.gcs-web.com/news-releases/news-release-details/dianthus-therapeutics-announces-positive-data-claseprubart-phase",
+    "when": "2027"
+   },
+   {
+    "item": "Imlifidase (kidney transplant desensitization) PDUFA",
+    "note": "Would displace IVIG and PLEX desensitization. No decision before Dec 14.",
+    "status": "pending",
+    "u": "https://www.hansabiopharma.com/media/press-releases/2026/pdufa-action-date-for-hansa-biopharmas-imlifidase-bla-set-for-december-19-2026/",
+    "when": "Dec 19, 2026"
+   },
+   {
+    "item": "Tanruprubart (GBS) BLA submission",
+    "note": "Guided to Q4 2026; not announced as of Dec 14.",
+    "status": "pending",
+    "u": "https://finviz.com/news/419405/annexon-reports-third-quarter-2026-financial-results-business-updates-and-key-anticipated-milestones",
+    "when": "Q4 2026"
+   },
+   {
+    "item": "Vyvgart pediatric gMG PDUFA; Vyvgart Hytrulo IMNM sBLA",
+    "note": "IMNM sBLA not announced as of Dec 14.",
+    "status": "pending",
+    "u": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "when": "Feb 2027; by YE 2026"
+   },
+   {
+    "item": "Miv-cel (SPS) BLA acceptance and priority review",
+    "note": "Rolling BLA completed by Nov 12; no FDA filing decision announced yet.",
+    "status": "pending",
+    "u": "https://finviz.com/news/421631/kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-cel-in-stiff-person-syndrome-and-reports-third-quarter-2026-financial-results",
+    "when": "By mid-Jan 2027"
+   },
+   {
+    "item": "Satralizumab (MOGAD) FDA decision",
+    "note": "Would be the first approved MOGAD therapy; IVIg is used off-label for maintenance.",
+    "status": "pending",
+    "u": "https://www.roche.com/media/releases/med-cor-2026-09-10",
+    "when": "Jan 10, 2027"
+   },
+   {
+    "item": "CY2028 MA and Part D proposed rule (CMS-2026-3533)",
+    "note": "Proposed. Nothing Ig-specific. Watch the final for UM or specialty-tier changes that reach SCIG.",
+    "status": "proposed",
+    "u": "https://www.hklaw.com/en/insights/publications/2026/11/cms-proposes-sweeping-medicare-advantage",
+    "when": "Comments due Jan 19, 2027"
+   }
+  ],
+  "window": {
+   "end": "2026-12-14",
+   "start": "2026-12-08"
+  }
+ },
+ {
+  "headline": "argenx's empasiprubart beat IVIg head-to-head in Phase 3 in MMN (non-inferior on grip strength, superior on all key secondaries), the first registrational win against IVIg in an indication where IVIg is the only approved therapy.",
+  "id": "2026-12-07",
+  "items": [
+   {
+    "date": "2026-12-02",
+    "doc": "argenx press release, EMPASSION Phase 3 topline (Dec 2, 2026)",
+    "label": "Company disclosure",
+    "links": [
+     {
+      "t": "argenx PR, EMPASSION topline (Dec 2, 2026)",
+      "u": "https://www.globenewswire.com/news-release/2026/12/02/3413643/0/en/argenx-announces-positive-topline-results-from-phase-3-empassion-study-of-empasiprubart-in-multifocal-motor-neuropathy.html"
+     },
+     {
+      "t": "BioPharma Dive: IVIg is the only approved MMN therapy (Dec 2, 2026)",
+      "u": "https://biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123"
+     },
+     {
+      "t": "pharmaphorum: no filing timing given (Dec 2, 2026)",
+      "u": "https://pharmaphorum.com/news/argenx-eyes-filings-multifocal-motor-neuropathy-drug"
+     }
+    ],
+    "now": "EMPASSION (n=154, 2:1 randomization) met its primary endpoint: non-inferiority to IVIg on 4-week average grip strength at week 24, with an 18.82 kPa greater improvement than IVIg (95% CI 14.32–23.33; p<0.0001). argenx says it was superior to IVIg on all key secondary endpoints, including MMN-RODS (+10.56 points vs IVIg, p<0.0001). Three discontinuations (two empasiprubart, one IVIg). Dosing is a short IV infusion every 4 weeks after initial dosing. No filing date given; argenx says it will engage regulators.",
+    "prior": "IVIg is the only approved MMN therapy. EMPASSION (empasiprubart vs IVIg, double-blind, double-dummy) was guided to read out in Dec 2026.",
+    "status": "Topline only, not peer-reviewed. What would change it: full data (effect durability, infection signal from complement blockade), filing timing, FDA label scope (IVIg-naive vs switch).",
+    "title": "Empasiprubart (anti-C2) non-inferior to IVIg in MMN, superior on all key secondaries",
+    "why": "Covered lives: MMN is IVIg's purest maintenance franchise, with no non-Ig alternative today, so every responding patient is potential lost chronic IVIg volume. Channel: empasiprubart is a provider-administered IV every 4 weeks, so it competes inside the same Part B/medical-benefit buy-and-bill and home-infusion channel as IVIg (ASP+6%, or ASP−28% in non-exempt 340B HOPDs from Jan 1, 2027), with shorter chair time; it does not move patients to the pharmacy benefit. Price: no price yet; our read is that superiority claims on function let argenx price at or above annual IVIg cost per patient. Timing (our inference, not company guidance): a 2027 filing would put a US decision around 2028, so no 2027 volume effect. Read-through: this raises the odds on EMVIGORATE, the head-to-head vs IVIg in CIDP due 2H 2027, which is the far larger Ig exposure."
+   },
+   {
+    "date": "2026-11-19",
+    "doc": "Regeneron spokesperson, quoted by BioPharma Dive (Nov 19, 2026)",
+    "label": "Company disclosure",
+    "links": [
+     {
+      "t": "BioPharma Dive: Livsayis approval and $410,000 list price (Nov 19, 2026)",
+      "u": "https://www.biopharmadive.com/news/regeneron-fda-approve-cemdisiran-livsayis-myasthenia-gravis-alnylam/875160/"
+     },
+     {
+      "t": "Regeneron: Livsayis approved by FDA (Nov 18, 2026)",
+      "u": "https://investor.regeneron.com/news-releases/news-release-details/livsayistm-cemdisiran-approved-fda-first-and-only-sirna-therapy"
+     }
+    ],
+    "now": "A Regeneron spokesperson gave BioPharma Dive a list price of $410,000 for a year's supply of Livsayis (cemdisiran, SC four times a year, AChR+ adult gMG). Klygefa (gefurulimab) price is still not disclosed. The Nov 23 brief was wrong on Livsayis: it relied on the company release and Fierce, and missed a trade-press article that quoted the spokesperson the day after approval.",
+    "prior": "The Nov 23 brief said neither Klygefa nor Livsayis had a disclosed WAC.",
+    "status": "List price per company spokesperson; not a WAC filing. What would change it: WAC in compendia, payer PA criteria, J-code assignment.",
+    "title": "Correction: Livsayis has a disclosed list price of $410,000 a year",
+    "why": "Price: first list-price anchor for a subcutaneous C5 option in gMG, usable now for FcRn/C5 price comparisons. Channel: as a provider-administered drug it will be paid under Part B at ASP+6% once it has ASP data and a code; at list-equivalent ASP that is roughly $435,000 a year at ASP+6% (illustrative). Ig consequence is second-order: it prices complement maintenance in AChR+ refractory gMG, where it competes with maintenance IVIg/SCIG, not crisis IVIg."
+   }
+  ],
+  "quiet": false,
+  "runDate": "2026-12-07",
+  "watchlist": [
+   {
+    "item": "OPPS 340B rate of ASP−28%",
+    "note": "Final. Still no lawsuit as of Dec 1. 340B Health's CEO says hospitals cannot sue until the cut takes effect and they receive lower payments, so expect a suit after Jan 1, not an injunction before it.",
+    "status": "final",
+    "u": "https://medicaidmonitor.org/articles/cc27e3ae-47f3-43ac-b21c-edc8e59cc5db",
+    "when": "Jan 1, 2027"
+   },
+   {
+    "item": "January 2027 ASP file (Q3 2026 sales)",
+    "note": "Not posted yet. Check standard IVIG ASPs for the discounting ADMA describes.",
+    "status": "pending",
+    "u": "https://www.cms.gov/medicare/payment/part-b-drugs/asp-pricing-files",
+    "when": "Dec 2026"
+   },
+   {
+    "item": "340B rebate pilot",
+    "note": "Covers MFP drugs only, so no Ig today. D. Me. denied the hospitals' request to block the pilot on Dec 4; AHA is appealing to the First Circuit and seeking emergency relief. Ig is exposed only if the pilot widens beyond MFP drugs.",
+    "status": "litigated",
+    "u": "https://www.aha.org/news/headline/2026-12-04-judge-denies-request-block-340b-rebate-pilot-program-aha-hospitals-appeal",
+    "when": "Jan 1, 2027"
+   },
+   {
+    "item": "GLOBE model (Part B international reference pricing)",
+    "note": "Final Sep 30. Plasma-derived products excluded, so Ig is out. Orphan-only drugs excluded, so most FcRn/C5 labels are likely out. Confirm when CMS names in-scope drugs.",
+    "status": "final",
+    "u": "https://www.goodwinlaw.com/en/insights/publications/2026/10/alerts-lifesciences-hltc-globe-mfn-drug-pricing-model-medicare-part-b-finalized-scaled-down-by-cms",
+    "when": "Reporting Jan 1, 2027; performance Apr 1, 2027"
+   },
+   {
+    "item": "Klygefa and Livsayis pricing and coding",
+    "note": "Livsayis list price $410,000/year (spokesperson). Klygefa price still undisclosed. Watch Klygefa WAC and benefit placement, Livsayis J-code or pass-through.",
+    "status": "pending",
+    "u": "https://www.biopharmadive.com/news/regeneron-fda-approve-cemdisiran-livsayis-myasthenia-gravis-alnylam/875160/",
+    "when": "Launch, timing not disclosed"
+   },
+   {
+    "item": "Empasiprubart in MMN: full EMPASSION data and filing timing",
+    "note": "Topline Dec 2 beat IVIg. Watch full data (durability, infections) and BLA timing; CIDP head-to-head (EMVIGORATE) due 2H 2027.",
+    "status": "pending",
+    "u": "https://www.globenewswire.com/news-release/2026/12/02/3413643/0/en/argenx-announces-positive-topline-results-from-phase-3-empassion-study-of-empasiprubart-in-multifocal-motor-neuropathy.html",
+    "when": "Not disclosed"
+   },
+   {
+    "item": "MoMeNtum (claseprubart, MMN) Ph2 topline",
+    "note": "46 patients. Not out as of Dec 7. Now reads against a positive IVIg head-to-head competitor.",
+    "status": "pending",
+    "u": "https://www.sec.gov/Archives/edgar/data/0001690585/000169058526000039/dnth-ex99_1.htm",
+    "when": "Dec 2026"
+   },
+   {
+    "item": "Imlifidase (kidney transplant desensitization) PDUFA",
+    "note": "Would displace IVIG and PLEX desensitization.",
+    "status": "pending",
+    "u": "https://www.hansabiopharma.com/media/press-releases/2026/pdufa-action-date-for-hansa-biopharmas-imlifidase-bla-set-for-december-19-2026/",
+    "when": "Dec 19, 2026"
+   },
+   {
+    "item": "Tanruprubart (GBS) BLA submission",
+    "note": "Single-infusion anti-C1q that would compete with acute IVIG in GBS. Not announced as of Dec 7.",
+    "status": "pending",
+    "u": "https://www.biospace.com/press-releases/annexon-reports-third-quarter-2026-financial-results-business-updates-and-key-anticipated-milestones",
+    "when": "Q4 2026"
+   },
+   {
+    "item": "Vyvgart pediatric gMG PDUFA; Vyvgart Hytrulo IMNM sBLA",
+    "note": "IMNM sBLA not announced as of Dec 7.",
+    "status": "pending",
+    "u": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "when": "Feb 2027; by YE 2026"
+   },
+   {
+    "item": "Miv-cel (SPS) BLA acceptance and priority review",
+    "note": "Rolling BLA completed by Nov 12; no FDA filing decision announced yet.",
+    "status": "pending",
+    "u": "https://finviz.com/news/421631/kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-cel-in-stiff-person-syndrome-and-reports-third-quarter-2026-financial-results",
+    "when": "By mid-Jan 2027"
+   },
+   {
+    "item": "CY2028 MA and Part D proposed rule (CMS-2026-3533)",
+    "note": "Proposed. Nothing Ig-specific found: MFP-linked specialty-tier and Part B cost-sharing changes, PA API mandate, inferred risk-adjustment model shadow-tested only. Watch the final for UM or specialty-tier changes that reach SCIG.",
+    "status": "proposed",
+    "u": "https://www.hklaw.com/en/insights/publications/2026/11/cms-proposes-sweeping-medicare-advantage",
+    "when": "Comments due Jan 19, 2027"
+   }
+  ],
+  "window": {
+   "end": "2026-12-07",
+   "start": "2026-11-24"
+  }
+ },
+ {
+  "headline": "FDA approved two subcutaneous C5 inhibitors for AChR+ gMG in one week, Klygefa (weekly, self-injected, pharmacy benefit) and Livsayis (quarterly, provider-administered, Part B), with no WAC disclosed for either.",
+  "id": "2026-11-23",
+  "items": [
+   {
+    "date": "2026-11-18",
+    "doc": "FDA approvals: Klygefa (gefurulimab), AstraZeneca, announced Nov 16, 2026 (Form 6-K); Livsayis (cemdisiran), Regeneron NDA, announced Nov 18, 2026",
+    "label": "Final",
+    "links": [
+     {
+      "t": "AstraZeneca Form 6-K: Klygefa approved in the US (Nov 16, 2026)",
+      "u": "https://www.sec.gov/Archives/edgar/data/0000901832/000165495426009808/a2301d.htm"
+     },
+     {
+      "t": "Regeneron: Livsayis (cemdisiran) approved by FDA (Nov 18, 2026)",
+      "u": "https://investor.regeneron.com/news-releases/news-release-details/livsayistm-cemdisiran-approved-fda-first-and-only-sirna-therapy"
+     },
+     {
+      "t": "Fierce Pharma: Regeneron FDA nod in crowded gMG market (Nov 19, 2026)",
+      "u": "https://www.fiercepharma.com/pharma/regeneron-breaks-through-neurology-barrier-fda-nod-crowded-myasthenia-gravis"
+     }
+    ],
+    "now": "Klygefa is approved for AChR+ adults, once-weekly SC self-administration by autoinjector. Livsayis (C5 siRNA) is approved for AChR+ adults, SC four times a year; Fierce, citing Citi, reports it must be given by a healthcare provider. Livsayis carries a meningococcal boxed warning and REMS. Neither company disclosed WAC or a launch date. Livsayis EU decision is guided to 2H 2027; Klygefa is already approved in the EU (add-on) and Japan.",
+    "prior": "US gMG complement options were IV Soliris/Ultomiris (Part B, buy-and-bill or home infusion) and daily SC Zilbrysq (pharmacy benefit). Cemdisiran was pending with a November action date.",
+    "status": "In force (FDA approval). What would change the economics: launch WAC, J-code assignment for Livsayis (initially miscellaneous code, pass-through application possible), and payer PA criteria (step through FcRn or prior C5).",
+    "title": "FDA approves two subcutaneous C5 inhibitors in AChR+ gMG in one week: Klygefa (weekly, self-injected) and Livsayis (quarterly, provider-administered)",
+    "why": "Channel: the two split by benefit. Klygefa is self-injected, so expect pharmacy-benefit coverage through specialty pharmacy (Part D for Medicare, with the 2025+ out-of-pocket cap) like Zilbrysq. Livsayis is provider-administered, so expect Part B buy-and-bill at ASP+6% (ASP−28% in non-exempt 340B HOPDs from Jan 1, 2027) once it has ASP and a J-code. Covered lives: AChR+ adult gMG only, the same population as every existing C5 option, so this reshuffles complement share more than it widens complement use; seronegative and MuSK+ patients remain FcRn or Ig territory. Price: WAC unknown, and that is the variable that matters for FcRn/C5 price comparisons. Ig impact is second-order: maintenance IVIG/SCIG in AChR+ refractory gMG faces two more non-infused options, but crisis and bridging IVIG use is unaffected."
+   }
+  ],
+  "quiet": false,
+  "runDate": "2026-11-23",
+  "watchlist": [
+   {
+    "item": "OPPS 340B rate of ASP−28%",
+    "note": "Final. Still no hospital lawsuit found as of Nov 23. Watch for a suit, an injunction or a correcting amendment before Jan 1.",
+    "status": "final",
+    "u": "https://www.cms.gov/newsroom/fact-sheets/calendar-year-2027-hospital-outpatient-prospective-payment-system-opps-ambulatory-surgical-center-0",
+    "when": "Jan 1, 2027"
+   },
+   {
+    "item": "January 2027 ASP file (Q3 2026 sales)",
+    "note": "Check standard IVIG ASPs for the discounting ADMA describes.",
+    "status": "pending",
+    "u": "https://finviz.com/news/415883/adma-biologics-reports-third-quarter-2026-financial-results-and-provides-business-update",
+    "when": "Dec 2026"
+   },
+   {
+    "item": "340B rebate pilot",
+    "note": "Covers MFP drugs only, so no Ig today. Judge heard oral argument on the hospitals' TRO motion on Nov 18, 2026; no ruling found as of Nov 23. Ig is exposed only if the pilot widens beyond MFP drugs.",
+    "status": "litigated",
+    "u": "https://340breport.com/fed-judge-holds-hearing-on-fate-of-hrsas-revamped-340b-rebate-pilot/",
+    "when": "Jan 1, 2027"
+   },
+   {
+    "item": "GLOBE model (Part B international reference pricing)",
+    "note": "Final Sep 30. Plasma-derived products are excluded, so Ig is out. Orphan-only drugs are excluded, so most FcRn/C5 labels are likely out. Confirm when CMS names in-scope drugs.",
+    "status": "final",
+    "u": "https://www.goodwinlaw.com/en/insights/publications/2026/10/alerts-lifesciences-hltc-globe-mfn-drug-pricing-model-medicare-part-b-finalized-scaled-down-by-cms",
+    "when": "Reporting Jan 1, 2027; performance Apr 1, 2027"
+   },
+   {
+    "item": "EMPASSION (empasiprubart vs IVIg, MMN) topline",
+    "note": "First head-to-head readout against IVIg in MMN.",
+    "status": "pending",
+    "u": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "when": "Dec 2026"
+   },
+   {
+    "item": "MoMeNtum (claseprubart, MMN) Ph2 topline",
+    "note": "46 patients.",
+    "status": "pending",
+    "u": "https://www.sec.gov/Archives/edgar/data/0001690585/000169058526000039/dnth-ex99_1.htm",
+    "when": "Dec 2026"
+   },
+   {
+    "item": "Imlifidase (kidney transplant desensitization) PDUFA",
+    "note": "Would displace IVIG and PLEX desensitization.",
+    "status": "pending",
+    "u": "https://pharmaphorum.com/news/hansa-closes-fda-verdict-transplant-drug-imlifidase",
+    "when": "Dec 19, 2026"
+   },
+   {
+    "item": "Vyvgart pediatric gMG PDUFA; Vyvgart Hytrulo IMNM sBLA",
+    "note": "Label expansion and new filing.",
+    "status": "pending",
+    "u": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "when": "Feb 2027; by YE 2026"
+   },
+   {
+    "item": "Klygefa and Livsayis launch pricing and coding",
+    "note": "WAC for both; benefit placement (Klygefa pharmacy, Livsayis Part B); Livsayis J-code or pass-through application.",
+    "status": "pending",
+    "u": "https://www.sec.gov/Archives/edgar/data/0000901832/000165495426009808/a2301d.htm",
+    "when": "Launch, timing not disclosed"
+   },
+   {
+    "item": "Miv-cel (SPS) BLA acceptance and priority review",
+    "note": "Rolling BLA completed by Nov 12; FDA filing decision due within 60 days. Company guides to a potential 2027 launch.",
+    "status": "pending",
+    "u": "https://finviz.com/news/421631/kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-cel-in-stiff-person-syndrome-and-reports-third-quarter-2026-financial-results",
+    "when": "By mid-Jan 2027"
+   }
+  ],
+  "window": {
+   "end": "2026-11-23",
+   "start": "2026-11-12"
+  }
+ },
+ {
+  "headline": "CMS finalized ASP−28% for 340B-acquired Part B drugs from Jan 1, 2027, cutting Medicare FFS payment for IVIG and infused FcRn/C5 drugs in non-exempt 340B hospital outpatient departments by 32%.",
+  "id": "2026-11-11",
+  "items": [
+   {
+    "date": "2026-11-04",
+    "doc": "CY 2027 OPPS/ASC final rule, CMS-1850-F; Federal Register doc. 2026-22739 (published Nov 6, 2026)",
+    "label": "Final",
+    "links": [
+     {
+      "t": "CMS fact sheet, CY 2027 OPPS/ASC final rule (Nov 4, 2026)",
+      "u": "https://www.cms.gov/newsroom/fact-sheets/calendar-year-2027-hospital-outpatient-prospective-payment-system-opps-ambulatory-surgical-center-0"
+     },
+     {
+      "t": "Federal Register 2026-22739 (Nov 6, 2026)",
+      "u": "https://www.federalregister.gov/documents/2026/11/06/2026-22739/medicare-program-hospital-outpatient-prospective-payment-and-ambulatory-surgical-center-payment"
+     },
+     {
+      "t": "AHA News: final vs proposed rate, exemptions, ceiling-price basis (Nov 4, 2026)",
+      "u": "https://www.aha.org/news/headline/2026-11-04-cms-finalizes-increases-medicare-hospital-outpatient-department-payment-rates-changes-site-neutral-and"
+     },
+     {
+      "t": "AFS: proposed ASP−33.4% and survey details (Jul 28, 2026)",
+      "u": "https://www.afslaw.com/perspectives/health-care-counsel-blog/2027-opps-and-asc-proposed-rule-cms-proposes-deep-340b"
+     },
+     {
+      "t": "AMP is WAC: modifiers and spread arithmetic (Nov 6, 2026)",
+      "u": "https://apteka.substack.com/p/amp-is-wac-11626-764"
+     },
+     {
+      "t": "AHA v. Becerra, 596 U.S. 724 (2022)",
+      "u": "https://www.supremecourt.gov/opinions/21pdf/20-1114_09m1.pdf"
+     }
+    ],
+    "now": "From Jan 1, 2027, 340B-acquired drugs are paid at ASP−28%, set from HRSA 340B ceiling-price data rather than the survey. Rural sole community, PPS-exempt cancer and children's hospitals stay at ASP+6%, as do non-340B hospitals. The cut is budget neutral: non-drug OPPS rates rise 7.5%. The 340B remedy offset rises from 0.5% to 2% a year until $7.8B is recouped, around 2031. 340B status is flagged on claims with the JG, TB or new ND modifier.",
+    "prior": "340B-acquired separately payable drugs were paid at ASP+6%, the same as non-340B. On July 2, CMS proposed ASP−33.4%, based on its 2026 drug acquisition cost survey.",
+    "status": "Final, in force Jan 1, 2027. No lawsuit found yet. Our read: the obvious hook is that CMS set the rate from ceiling prices, not the survey, while AHA v. Becerra (2022) tied group-specific rates to survey data. An injunction before Jan 1 or a correcting amendment would change it.",
+    "title": "CMS finalizes ASP−28% for 340B-acquired drugs in hospital outpatient departments",
+    "why": "Channel: 340B hospital, Medicare FFS only. Price: Medicare pays 72% of ASP instead of 106% for IVIG J-codes and infused FcRn/C5 drugs in non-exempt 340B HOPDs, a 32% cut per gram. The rule summaries list hospital exemptions only; we found no Ig or plasma-product carve-out. Spread: if a brand's 340B ceiling sits near the 23.1% statutory minimum, the hospital margin on a Medicare FFS gram goes from about +29 points of ASP to about −5. This is illustrative: ceiling prices are confidential and inflation penalties make them deeper. Expect pressure to move Medicare FFS maintenance patients (CIDP, MG, PI) out of 340B HOPDs to physician-office settings (still ASP+6%) or home. Ig versus FcRn economics inside the HOPD do not change, because both take the same cut. Infusion administration codes gain from the 7.5% non-drug increase at every OPPS hospital."
+   },
+   {
+    "date": "2026-11-04",
+    "doc": "ADMA Biologics Q3 2026 results",
+    "label": "Company disclosure",
+    "links": [
+     {
+      "t": "ADMA Q3 2026 results release",
+      "u": "https://finviz.com/news/415883/adma-biologics-reports-third-quarter-2026-financial-results-and-provides-business-update"
+     },
+     {
+      "t": "ADMA Q3 2026 earnings call highlights (Nov 4, 2026)",
+      "u": "https://marketbeat.com/instant-alerts/transcript-adma-biologics-q3-earnings-call-highlights-2026-11-04"
+     },
+     {
+      "t": "Grifols Q3 2026 results (SEC 6-K)",
+      "u": "https://www.sec.gov/Archives/edgar/data/0001438569/000110465926121154/tm2628724d1_6k.htm"
+     }
+    ],
+    "now": "Q3 2026 Bivigam revenue was $15.4M (−21% quarter on quarter). ADMA attributes this to \"continued competitive pricing and channel inventory pressures in the standard immunoglobulin (IG) market\" and says it is not matching \"aggressive competitor rebating and discounting\". Its inventory rose to $266.1M from $206.5M at end-2025. Asceniv kept growing.",
+    "prior": "Q2 2026 Bivigam revenue was $19.4M.",
+    "status": "Company statement, not policy. The January 2027 ASP file (posted in December) and Q4 results will confirm or refute it.",
+    "title": "ADMA reports aggressive rebating in standard IVIG",
+    "why": "Price: a manufacturer says net prices for standard 10% IVIG are falling through rebates. That reaches ASP and specialty pharmacy acquisition grids before WAC moves. Channel: specialty pharmacy and distributor inventory. It should show in the January 2027 ASP file, which reflects Q3 2026 sales. Open question: which brands are rebating, and to whom. Grifols' Q3 IG growth of +11.3% cc does not split price and volume, so the two fit together if growth is volume-led."
+   }
+  ],
+  "quiet": false,
+  "runDate": "2026-11-11",
+  "watchlist": [
+   {
+    "item": "OPPS 340B rate of ASP−28%",
+    "note": "Final. Watch for a hospital lawsuit, an injunction or a correcting amendment.",
+    "status": "final",
+    "u": "https://www.cms.gov/newsroom/fact-sheets/calendar-year-2027-hospital-outpatient-prospective-payment-system-opps-ambulatory-surgical-center-0",
+    "when": "Jan 1, 2027"
+   },
+   {
+    "item": "January 2027 ASP file (Q3 2026 sales)",
+    "note": "Check standard IVIG ASPs for the discounting ADMA describes.",
+    "status": "pending",
+    "u": "https://finviz.com/news/415883/adma-biologics-reports-third-quarter-2026-financial-results-and-provides-business-update",
+    "when": "Dec 2026"
+   },
+   {
+    "item": "340B rebate pilot",
+    "note": "Covers MFP drugs only, so no Ig today. Preliminary-injunction motion pending in AHA v. Kennedy (D. Me., filed Oct 9). Ig is exposed only if the pilot widens beyond MFP drugs.",
+    "status": "litigated",
+    "u": "https://www.beckershospitalreview.com/legal-regulatory-issues/hospitals-sue-hhs-to-block-340b-rebate-plan/",
+    "when": "Jan 1, 2027"
+   },
+   {
+    "item": "GLOBE model (Part B international reference pricing)",
+    "note": "Final Sep 30. Plasma-derived products are excluded, so Ig is out. Orphan-only drugs are excluded, so most FcRn/C5 labels are likely out. Confirm when CMS names in-scope drugs.",
+    "status": "final",
+    "u": "https://www.goodwinlaw.com/en/insights/publications/2026/10/alerts-lifesciences-hltc-globe-mfn-drug-pricing-model-medicare-part-b-finalized-scaled-down-by-cms",
+    "when": "Reporting Jan 1, 2027; performance Apr 1, 2027"
+   },
+   {
+    "item": "Cemdisiran (C5 siRNA) in gMG, FDA decision",
+    "note": "Would be the first quarterly SC complement option in gMG.",
+    "status": "pending",
+    "u": "https://www.sec.gov/Archives/edgar/data/0000872589/000087258926000032/exhibit991q32026.htm",
+    "when": "Nov 2026"
+   },
+   {
+    "item": "EMPASSION (empasiprubart vs IVIg, MMN) topline",
+    "note": "First head-to-head readout against IVIg in MMN.",
+    "status": "pending",
+    "u": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "when": "Dec 2026"
+   },
+   {
+    "item": "MoMeNtum (claseprubart, MMN) Ph2 topline",
+    "note": "46 patients.",
+    "status": "pending",
+    "u": "https://www.sec.gov/Archives/edgar/data/0001690585/000169058526000039/dnth-ex99_1.htm",
+    "when": "Dec 2026"
+   },
+   {
+    "item": "Imlifidase (kidney transplant desensitization) PDUFA",
+    "note": "Would displace IVIG and PLEX desensitization.",
+    "status": "pending",
+    "u": "https://pharmaphorum.com/news/hansa-closes-fda-verdict-transplant-drug-imlifidase",
+    "when": "Dec 19, 2026"
+   },
+   {
+    "item": "Vyvgart pediatric gMG PDUFA; Vyvgart Hytrulo IMNM sBLA",
+    "note": "Label expansion and new filing.",
+    "status": "pending",
+    "u": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
+    "when": "Feb 2027; by YE 2026"
+   }
+  ],
+  "window": {
+   "end": "2026-11-11",
+   "start": "2026-11-04"
+  }
+ }
+]

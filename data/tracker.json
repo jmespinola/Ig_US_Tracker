@@ -1,0 +1,2117 @@
+{
+ "axis": {
+  "end": "2029-01-01",
+  "start": "2022-01-01"
+ },
+ "indications": [
+  {
+   "exposure": "High Ig exposure",
+   "full": "Generalized myasthenia gravis (gMG)",
+   "id": "gmg",
+   "level": "danger",
+   "name": "gMG",
+   "order": 0,
+   "specialty": "Neurology / immunology"
+  },
+  {
+   "exposure": "Very high Ig exposure",
+   "full": "Chronic inflammatory demyelinating polyneuropathy (CIDP)",
+   "id": "cidp",
+   "level": "danger",
+   "name": "CIDP",
+   "order": 1,
+   "specialty": "Neurology / immunology"
+  },
+  {
+   "exposure": "High Ig exposure",
+   "full": "Multifocal motor neuropathy (MMN)",
+   "id": "mmn",
+   "level": "danger",
+   "name": "MMN",
+   "order": 2,
+   "specialty": "Neurology / immunology"
+  },
+  {
+   "exposure": "High Ig exposure",
+   "full": "Inflammatory myopathies: immune-mediated necrotizing myopathy (IMNM) and dermatomyositis (DM)",
+   "id": "myositis-imnm-dm",
+   "level": "danger",
+   "name": "Myositis (IMNM, DM)",
+   "order": 3,
+   "specialty": "Neurology / immunology"
+  },
+  {
+   "exposure": "High Ig exposure per episode",
+   "full": "Guillain-Barré syndrome (GBS)",
+   "id": "gbs",
+   "level": "danger",
+   "name": "GBS",
+   "order": 4,
+   "specialty": "Neurology / immunology"
+  },
+  {
+   "exposure": "Medium-high Ig exposure",
+   "full": "Stiff-person syndrome (SPS)",
+   "id": "stiff-person-syndrome",
+   "level": "warning",
+   "name": "Stiff-person syndrome",
+   "order": 5,
+   "specialty": "Neurology / immunology"
+  },
+  {
+   "exposure": "Medium Ig exposure",
+   "full": "Myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD)",
+   "id": "mogad",
+   "level": "warning",
+   "name": "MOGAD",
+   "order": 6,
+   "specialty": "Neurology / immunology"
+  },
+  {
+   "exposure": "Low Ig exposure",
+   "full": "Sjögren's disease",
+   "id": "sj-gren-s-disease",
+   "level": "success",
+   "name": "Sjögren's disease",
+   "order": 7,
+   "specialty": "Neurology / immunology"
+  },
+  {
+   "exposure": "Medium Ig exposure",
+   "full": "Immune thrombocytopenia (ITP)",
+   "id": "itp",
+   "level": "warning",
+   "name": "ITP",
+   "order": 8,
+   "specialty": "Hematology"
+  },
+  {
+   "exposure": "High Ig exposure (IVIG + steroids is standard)",
+   "full": "Fetal and neonatal alloimmune thrombocytopenia (FNAIT)",
+   "id": "fnait",
+   "level": "danger",
+   "name": "FNAIT",
+   "order": 9,
+   "specialty": "Hematology"
+  },
+  {
+   "exposure": "Medium Ig exposure",
+   "full": "Hemolytic disease of the fetus and newborn (HDFN)",
+   "id": "hdfn",
+   "level": "warning",
+   "name": "HDFN",
+   "order": 10,
+   "specialty": "Hematology"
+  },
+  {
+   "exposure": "Low Ig exposure",
+   "full": "Warm autoimmune hemolytic anemia (wAIHA)",
+   "id": "waiha",
+   "level": "success",
+   "name": "wAIHA",
+   "order": 11,
+   "specialty": "Hematology"
+  },
+  {
+   "exposure": "High Ig exposure",
+   "full": "Transplant desensitization (highly sensitized kidney transplant candidates)",
+   "id": "transplant-desensitization",
+   "level": "danger",
+   "name": "Transplant desensitization",
+   "order": 12,
+   "specialty": "Others"
+  },
+  {
+   "exposure": "Low-medium Ig exposure",
+   "full": "IgG4-related disease (IgG4-RD)",
+   "id": "igg4-related-disease",
+   "level": "success",
+   "name": "IgG4-related disease",
+   "order": 13,
+   "specialty": "Others"
+  },
+  {
+   "exposure": "Context lane",
+   "full": "Total immunoglobulin market (context, not an indication)",
+   "id": "total-ig-market",
+   "level": "neutral",
+   "name": "Total Ig market",
+   "order": 14,
+   "specialty": "Others"
+  }
+ ],
+ "lanes": [
+  {
+   "com": {
+    "k": "on",
+    "t": "US · EU · JP"
+   },
+   "drug": "Ravulizumab",
+   "id": "gmg--ravulizumab",
+   "ind": "gmg",
+   "order": 0,
+   "stage": "on",
+   "sub": "AstraZeneca, Ultomiris",
+   "watch": false
+  },
+  {
+   "com": {
+    "k": "on",
+    "t": "US · EU · JP"
+   },
+   "drug": "Rozanolixizumab",
+   "id": "gmg--rozanolixizumab",
+   "ind": "gmg",
+   "order": 1,
+   "stage": "on",
+   "sub": "UCB, Rystiggo",
+   "watch": false
+  },
+  {
+   "com": {
+    "k": "on",
+    "t": "US · EU · JP"
+   },
+   "drug": "Zilucoplan",
+   "id": "gmg--zilucoplan",
+   "ind": "gmg",
+   "order": 2,
+   "stage": "on",
+   "sub": "UCB, Zilbrysq",
+   "watch": false
+  },
+  {
+   "com": {
+    "k": "on",
+    "t": "US"
+   },
+   "drug": "Efgartigimod",
+   "id": "gmg--efgartigimod",
+   "ind": "gmg",
+   "order": 3,
+   "stage": "on",
+   "sub": "argenx, Vyvgart",
+   "watch": false
+  },
+  {
+   "com": {
+    "k": "on",
+    "t": "US"
+   },
+   "drug": "Nipocalimab",
+   "id": "gmg--nipocalimab",
+   "ind": "gmg",
+   "order": 4,
+   "stage": "on",
+   "sub": "J&J, Imaavy",
+   "watch": false
+  },
+  {
+   "com": {
+    "k": "on",
+    "t": "US, since Dec 2025"
+   },
+   "drug": "Inebilizumab",
+   "id": "gmg--inebilizumab",
+   "ind": "gmg",
+   "order": 5,
+   "stage": "on",
+   "sub": "Amgen, Uplizna",
+   "watch": false
+  },
+  {
+   "com": null,
+   "drug": "Cemdisiran",
+   "id": "gmg--cemdisiran",
+   "ind": "gmg",
+   "order": 6,
+   "stage": "filed",
+   "sub": "Regeneron, C5 siRNA",
+   "watch": true
+  },
+  {
+   "com": null,
+   "drug": "Claseprubart",
+   "id": "gmg--claseprubart",
+   "ind": "gmg",
+   "order": 7,
+   "stage": "ph3",
+   "sub": "Dianthus, anti-C1s",
+   "watch": true
+  },
+  {
+   "com": null,
+   "drug": "Batoclimab",
+   "id": "gmg--batoclimab",
+   "ind": "gmg",
+   "order": 8,
+   "stage": "failed",
+   "sub": "Immunovant, FcRn",
+   "watch": false
+  },
+  {
+   "com": {
+    "k": "on",
+    "t": "US"
+   },
+   "drug": "Efgartigimod SC",
+   "id": "cidp--efgartigimod-sc",
+   "ind": "cidp",
+   "order": 9,
+   "stage": "on",
+   "sub": "argenx, Vyvgart Hytrulo",
+   "watch": false
+  },
+  {
+   "com": {
+    "k": "off",
+    "t": "US, gMG/wAIHA label"
+   },
+   "drug": "Nipocalimab",
+   "id": "cidp--nipocalimab",
+   "ind": "cidp",
+   "order": 10,
+   "stage": "ph3",
+   "sub": "J&J, Imaavy",
+   "watch": true
+  },
+  {
+   "com": null,
+   "drug": "Claseprubart",
+   "id": "cidp--claseprubart",
+   "ind": "cidp",
+   "order": 11,
+   "stage": "ph3",
+   "sub": "Dianthus, anti-C1s",
+   "watch": true
+  },
+  {
+   "com": null,
+   "drug": "Riliprubart",
+   "id": "cidp--riliprubart",
+   "ind": "cidp",
+   "order": 12,
+   "stage": "ph3",
+   "sub": "Sanofi, anti-C1s",
+   "watch": true
+  },
+  {
+   "com": null,
+   "drug": "Empasiprubart",
+   "id": "cidp--empasiprubart",
+   "ind": "cidp",
+   "order": 13,
+   "stage": "ph3",
+   "sub": "argenx, anti-C2",
+   "watch": true
+  },
+  {
+   "com": null,
+   "drug": "Empasiprubart",
+   "id": "mmn--empasiprubart",
+   "ind": "mmn",
+   "order": 14,
+   "stage": "ph3",
+   "sub": "argenx, anti-C2",
+   "watch": true
+  },
+  {
+   "com": null,
+   "drug": "Claseprubart",
+   "id": "mmn--claseprubart",
+   "ind": "mmn",
+   "order": 15,
+   "stage": "ph2",
+   "sub": "Dianthus, anti-C1s",
+   "watch": true
+  },
+  {
+   "com": {
+    "k": "on",
+    "t": "US, approved Aug 27, 2026"
+   },
+   "drug": "Brepocitinib",
+   "id": "myositis-imnm-dm--brepocitinib",
+   "ind": "myositis-imnm-dm",
+   "order": 16,
+   "stage": "on",
+   "sub": "Priovant, Lisraya",
+   "watch": false
+  },
+  {
+   "com": {
+    "k": "off",
+    "t": "US, gMG/CIDP label"
+   },
+   "drug": "Efgartigimod SC",
+   "id": "myositis-imnm-dm--efgartigimod-sc",
+   "ind": "myositis-imnm-dm",
+   "order": 17,
+   "stage": "ph3",
+   "sub": "argenx, Vyvgart Hytrulo",
+   "watch": true
+  },
+  {
+   "com": null,
+   "drug": "Tanruprubart",
+   "id": "gbs--tanruprubart",
+   "ind": "gbs",
+   "order": 19,
+   "stage": "filed",
+   "sub": "Annexon, anti-C1q",
+   "watch": true
+  },
+  {
+   "com": null,
+   "drug": "Miv-cel (KYV-101)",
+   "id": "stiff-person-syndrome--miv-cel-kyv-101",
+   "ind": "stiff-person-syndrome",
+   "order": 20,
+   "stage": "filed",
+   "sub": "Kyverna, CD19 CAR-T",
+   "watch": true
+  },
+  {
+   "com": {
+    "k": "off",
+    "t": "US, NMOSD label"
+   },
+   "drug": "Satralizumab",
+   "id": "mogad--satralizumab",
+   "ind": "mogad",
+   "order": 21,
+   "stage": "filed",
+   "sub": "Roche, Enspryng",
+   "watch": true
+  },
+  {
+   "com": null,
+   "drug": "Dazodalibep",
+   "id": "sj-gren-s-disease--dazodalibep",
+   "ind": "sj-gren-s-disease",
+   "order": 22,
+   "stage": "ph3",
+   "sub": "Amgen, anti-CD40L",
+   "watch": true
+  },
+  {
+   "com": null,
+   "drug": "Ianalumab",
+   "id": "sj-gren-s-disease--ianalumab",
+   "ind": "sj-gren-s-disease",
+   "order": 23,
+   "stage": "filed",
+   "sub": "Novartis, BAFF-R",
+   "watch": true
+  },
+  {
+   "com": {
+    "k": "off",
+    "t": "US, gMG/CIDP label"
+   },
+   "drug": "Efgartigimod SC",
+   "id": "sj-gren-s-disease--efgartigimod-sc",
+   "ind": "sj-gren-s-disease",
+   "order": 24,
+   "stage": "ph3",
+   "sub": "argenx, Vyvgart Hytrulo",
+   "watch": true
+  },
+  {
+   "com": {
+    "k": "off",
+    "t": "US, gMG/wAIHA label"
+   },
+   "drug": "Nipocalimab",
+   "id": "sj-gren-s-disease--nipocalimab",
+   "ind": "sj-gren-s-disease",
+   "order": 25,
+   "stage": "ph3",
+   "sub": "J&J, Imaavy",
+   "watch": true
+  },
+  {
+   "com": {
+    "k": "on",
+    "t": "US · EU · JP"
+   },
+   "drug": "Rilzabrutinib",
+   "id": "itp--rilzabrutinib",
+   "ind": "itp",
+   "order": 26,
+   "stage": "on",
+   "sub": "Sanofi, Wayrilz",
+   "watch": false
+  },
+  {
+   "com": {
+    "k": "off",
+    "t": "US; on-label in Japan only"
+   },
+   "drug": "Efgartigimod IV",
+   "id": "itp--efgartigimod-iv",
+   "ind": "itp",
+   "order": 27,
+   "stage": "ph3",
+   "sub": "argenx, Vyvgart",
+   "watch": true
+  },
+  {
+   "com": null,
+   "drug": "Ianalumab",
+   "id": "itp--ianalumab",
+   "ind": "itp",
+   "order": 28,
+   "stage": "ph3",
+   "sub": "Novartis, BAFF-R",
+   "watch": true
+  },
+  {
+   "com": null,
+   "drug": "ASH guideline",
+   "id": "itp--ash-guideline",
+   "ind": "itp",
+   "order": 29,
+   "stage": "signal",
+   "sub": "2026 update",
+   "watch": false
+  },
+  {
+   "com": {
+    "k": "off",
+    "t": "US; off-label use in pregnancy unlikely"
+   },
+   "drug": "Nipocalimab",
+   "id": "fnait--nipocalimab",
+   "ind": "fnait",
+   "order": 30,
+   "stage": "ph3",
+   "sub": "J&J, Imaavy",
+   "watch": true
+  },
+  {
+   "com": {
+    "k": "off",
+    "t": "US; off-label use in pregnancy unlikely"
+   },
+   "drug": "Nipocalimab",
+   "id": "hdfn--nipocalimab",
+   "ind": "hdfn",
+   "order": 31,
+   "stage": "ph3",
+   "sub": "J&J, Imaavy",
+   "watch": true
+  },
+  {
+   "com": {
+    "k": "on",
+    "t": "US, approved Aug 24, 2026"
+   },
+   "drug": "Nipocalimab",
+   "id": "waiha--nipocalimab",
+   "ind": "waiha",
+   "order": 32,
+   "stage": "on",
+   "sub": "J&J, Imaavy",
+   "watch": false
+  },
+  {
+   "com": {
+    "k": "off",
+    "t": "US · EU, ITP label"
+   },
+   "drug": "Rilzabrutinib",
+   "id": "waiha--rilzabrutinib",
+   "ind": "waiha",
+   "order": 33,
+   "stage": "ph3",
+   "sub": "Sanofi, Wayrilz",
+   "watch": true
+  },
+  {
+   "com": {
+    "k": "on",
+    "t": "EU only, conditional since 2020"
+   },
+   "drug": "Imlifidase",
+   "id": "transplant-desensitization--imlifidase",
+   "ind": "transplant-desensitization",
+   "order": 34,
+   "stage": "filed",
+   "sub": "Hansa, Idefirix",
+   "watch": true
+  },
+  {
+   "com": {
+    "k": "on",
+    "t": "US"
+   },
+   "drug": "Inebilizumab",
+   "id": "igg4-related-disease--inebilizumab",
+   "ind": "igg4-related-disease",
+   "order": 35,
+   "stage": "on",
+   "sub": "Amgen, Uplizna",
+   "watch": false
+  },
+  {
+   "com": null,
+   "drug": "Ig demand signal",
+   "id": "total-ig-market--ig-demand-signal",
+   "ind": "total-ig-market",
+   "order": 36,
+   "stage": "signal",
+   "sub": "Grifols",
+   "watch": false
+  },
+  {
+   "com": {
+    "k": "off",
+    "t": "US, gMG/wAIHA label"
+   },
+   "drug": "Nipocalimab",
+   "id": "myositis-imnm-dm--nipocalimab",
+   "ind": "myositis-imnm-dm",
+   "order": 18,
+   "stage": "ph2",
+   "sub": "J&J, Imaavy",
+   "watch": true
+  },
+  {
+   "com": null,
+   "drug": "Rilzabrutinib",
+   "id": "igg4-related-disease--rilzabrutinib",
+   "ind": "igg4-related-disease",
+   "order": 37,
+   "stage": "ph3",
+   "sub": "Sanofi, Wayrilz",
+   "watch": true
+  },
+  {
+   "com": null,
+   "drug": "Gefurulimab",
+   "id": "gmg--gefurulimab",
+   "ind": "gmg",
+   "order": 38,
+   "sub": "AstraZeneca (Alexion)",
+   "watch": true
+  }
+ ],
+ "milestones": [
+  {
+   "addedAt": "2026-09-22",
+   "date": "2022-04-28",
+   "end": null,
+   "event": "FDA approval, AChR+ adults; IV every 8 weeks",
+   "id": "m-4409ea6707",
+   "label": "Apr 28, 2022",
+   "lane": "gmg--ravulizumab",
+   "region": "US",
+   "src": {
+    "t": "AstraZeneca PR, Ultomiris gMG US approval (Apr 2022)",
+    "u": "https://www.astrazeneca.com/media-centre/press-releases/2022/ultomiris-approved-in-the-us-for-adults-with-generalised-myasthenia-gravis.html"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "a"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2023-06-26",
+   "end": null,
+   "event": "FDA approval, AChR+ or MuSK+ adults",
+   "id": "m-cadfc89136",
+   "label": "Jun 2023",
+   "lane": "gmg--rozanolixizumab",
+   "region": "US",
+   "src": {
+    "t": "UCB PR, Rystiggo EC approval (Jan 2024)",
+    "u": "https://www.ucb.com/newsroom/press-releases/article/ucb-announces-european-commission-approval-of-rystiggorv-rozanolixizumab-for-the-treatment-of-adults-with-generalized-myasthenia-gravis-in-europe"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "a"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2023-09-25",
+   "end": null,
+   "event": "Japan approval",
+   "id": "m-8cc971be27",
+   "label": "Sep 25, 2023",
+   "lane": "gmg--rozanolixizumab",
+   "region": "JP",
+   "src": {
+    "t": "UCB PR, Rystiggo and Zilbrysq Japan approval (Sep 2023)",
+    "u": "https://www.ucb.com/newsroom/press-releases/article/ucb-announces-approval-of-rystiggor-rozanolixizumab-and-zilbrysqr-zilucoplan-for-the-treatment-of-adult-patients-with-generalized-myasthenia-gravis-in-japan"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "a"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2024-01-05",
+   "end": null,
+   "event": "EC approval, add-on therapy, AChR+ or MuSK+",
+   "id": "m-ce7e654c8a",
+   "label": "Jan 5, 2024",
+   "lane": "gmg--rozanolixizumab",
+   "region": "EU",
+   "src": {
+    "t": "UCB PR, Rystiggo EC approval (Jan 2024)",
+    "u": "https://www.ucb.com/newsroom/press-releases/article/ucb-announces-european-commission-approval-of-rystiggorv-rozanolixizumab-for-the-treatment-of-adults-with-generalized-myasthenia-gravis-in-europe"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "a"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2023-09-25",
+   "end": null,
+   "event": "Japan approval",
+   "id": "m-b9f9aa9f3c",
+   "label": "Sep 25, 2023",
+   "lane": "gmg--zilucoplan",
+   "region": "JP",
+   "src": {
+    "t": "UCB PR, Rystiggo and Zilbrysq Japan approval (Sep 2023)",
+    "u": "https://www.ucb.com/newsroom/press-releases/article/ucb-announces-approval-of-rystiggor-rozanolixizumab-and-zilbrysqr-zilucoplan-for-the-treatment-of-adult-patients-with-generalized-myasthenia-gravis-in-japan"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "a"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2023-10-17",
+   "end": null,
+   "event": "FDA approval, AChR+ adults; daily SC self-injection",
+   "id": "m-74cc2bb9b5",
+   "label": "Oct 17, 2023",
+   "lane": "gmg--zilucoplan",
+   "region": "US",
+   "src": {
+    "t": "UCB PR, Zilbrysq FDA approval (Oct 2023)",
+    "u": "https://www.ucb.com/newsroom/press-releases/article/ucb-announces-us-fda-approval-of-zilbrysqr-zilucoplan-for-the-treatment-of-adults-with-generalized-myasthenia-gravis"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "a"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2023-12-01",
+   "end": null,
+   "event": "EC approval, add-on therapy, AChR+",
+   "id": "m-8c843d3595",
+   "label": "Dec 2023",
+   "lane": "gmg--zilucoplan",
+   "region": "EU",
+   "src": {
+    "t": "UCB PR, Zilbrysq EC approval (Dec 2023)",
+    "u": "https://www.ucb.com/newsroom/press-releases/article/ucb-announces-european-commission-approval-of-zilbrysqrv-zilucoplan-for-the-treatment-of-adults-with-generalized-myasthenia-gravis"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "a"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2026-05-10",
+   "end": null,
+   "event": "Label expanded to all serotypes, incl. seronegative gMG",
+   "id": "m-4b9649f505",
+   "label": "May 2026",
+   "lane": "gmg--efgartigimod",
+   "region": "US",
+   "src": {
+    "t": "argenx PR, Vyvgart all-serotype gMG (May 2026)",
+    "u": "https://argenx.com/news/2026/press-release-3291372"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "a"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2025-04-29",
+   "end": null,
+   "event": "FDA approval, AChR+ or MuSK+, age 12+",
+   "id": "m-e4883c4b3a",
+   "label": "Apr 29, 2025",
+   "lane": "gmg--nipocalimab",
+   "region": "US",
+   "src": {
+    "t": "Drugs.com, Imaavy approval history and pipeline",
+    "u": "https://www.drugs.com/history/imaavy.html"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "a"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2025-12-11",
+   "end": null,
+   "event": "FDA approval, AChR+ or MuSK+ adults; 2 maintenance doses per year",
+   "id": "m-ee7dba439d",
+   "label": "Dec 11, 2025",
+   "lane": "gmg--inebilizumab",
+   "region": "US",
+   "src": {
+    "t": "Amgen PR, Uplizna gMG FDA approval (Dec 2025)",
+    "u": "https://www.amgen.com/newsroom/press-releases/2025/12/fda-approves-uplizna-for-adults-with-generalized-myasthenia-gravis"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "a"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2026-06-22",
+   "end": null,
+   "event": "FDA NDA accepted (Priority Review) and EMA MAA accepted",
+   "id": "m-2280ef3002",
+   "label": "Jun 22, 2026",
+   "lane": "gmg--cemdisiran",
+   "region": "US",
+   "src": {
+    "t": "Regeneron PR, cemdisiran filings accepted (Jun 2026)",
+    "u": "https://investor.regeneron.com/news-releases/news-release-details/cemdisiran-regulatory-submissions-accepted-review-fda-and-ema"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "g"
+  },
+  {
+   "addedAt": "2026-12-02",
+   "date": "2026-11-18",
+   "end": null,
+   "event": "FDA approval as Livsayis, AChR+ adults; SC every 3 months; meningococcal boxed warning and REMS",
+   "id": "m-52b0a9e15f",
+   "label": "Nov 18, 2026",
+   "lane": "gmg--cemdisiran",
+   "region": "US",
+   "src": {
+    "t": "Livsayis (cemdisiran) approved by FDA as first and only siRNA therapy for gMG",
+    "u": "https://investor.regeneron.com/news-releases/news-release-details/livsayistm-cemdisiran-approved-fda-first-and-only-sirna-therapy"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "a"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": null,
+   "end": "2027-12-31",
+   "event": "European Commission decision",
+   "id": "m-bfff031ff7",
+   "label": "Expected 2H 2027",
+   "lane": "gmg--cemdisiran",
+   "region": "EU",
+   "src": {
+    "t": "Regeneron PR, cemdisiran filings accepted (Jun 2026)",
+    "u": "https://investor.regeneron.com/news-releases/news-release-details/cemdisiran-regulatory-submissions-accepted-review-fda-and-ema"
+   },
+   "start": "2027-07-01",
+   "tbd": false,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": null,
+   "end": "2028-12-31",
+   "event": "Ph3 gMG topline",
+   "id": "m-4552ab8a59",
+   "label": "Expected 2H 2028",
+   "lane": "gmg--claseprubart",
+   "region": "Global",
+   "src": {
+    "t": "Dianthus Q1 2026 results PR (May 2026)",
+    "u": "https://www.globenewswire.com/news-release/2026/05/05/3288200/0/en/Dianthus-Therapeutics-Highlights-Recent-Business-Achievements-and-Reports-Q1-2026-Financial-Results.html"
+   },
+   "start": "2028-07-01",
+   "tbd": false,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2025-03-19",
+   "end": null,
+   "event": "Ph3 gMG and Ph2b CIDP positive, but company will not file",
+   "id": "m-1da7cbd0f3",
+   "label": "Mar 2025",
+   "lane": "gmg--batoclimab",
+   "region": "Global",
+   "src": {
+    "t": "Fierce Biotech, Immunovant will not file batoclimab (Mar 2025)",
+    "u": "https://www.fiercebiotech.com/biotech/immunovant-posts-phase-3-autoimmune-win-wont-seek-approval"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "f"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2024-06-21",
+   "end": null,
+   "event": "FDA approval in CIDP, first FcRn blocker in CIDP",
+   "id": "m-f7e4d6f20f",
+   "label": "Jun 21, 2024",
+   "lane": "cidp--efgartigimod-sc",
+   "region": "US",
+   "src": {
+    "t": "argenx PR, Vyvgart Hytrulo CIDP FDA approval (Jun 2024)",
+    "u": "https://argenx.com/news/2024/argenx-announces-fda-approval-vyvgart-hytrulo-chronic-inflammatory-demyelinating-polyneuropathy"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "a"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": null,
+   "end": null,
+   "event": "ARISE Ph3 in CIDP ongoing",
+   "id": "m-a70fecd0ff",
+   "label": "No date disclosed",
+   "lane": "cidp--nipocalimab",
+   "region": "Global",
+   "src": {
+    "t": "Drugs.com, Imaavy approval history and pipeline",
+    "u": "https://www.drugs.com/history/imaavy.html"
+   },
+   "start": null,
+   "tbd": true,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2026-03-09",
+   "end": null,
+   "event": "CAPTIVATE Ph3 early GO after Part A interim",
+   "id": "m-a5542beaab",
+   "label": "Mar 9, 2026",
+   "lane": "cidp--claseprubart",
+   "region": "Global",
+   "src": {
+    "t": "Dianthus PR, CAPTIVATE early GO (Mar 2026)",
+    "u": "https://investor.dianthustx.com/news-releases/news-release-details/dianthus-therapeutics-announces-early-go-decision-following"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "r"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": null,
+   "end": "2028-12-31",
+   "event": "CAPTIVATE Part B topline (randomized withdrawal)",
+   "id": "m-f3f8f60f4c",
+   "label": "Expected by YE 2028",
+   "lane": "cidp--claseprubart",
+   "region": "Global",
+   "src": {
+    "t": "Dianthus Q3 2026 results (SEC 8-K, Nov 4, 2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/0001690585/000169058526000039/dnth-ex99_1.htm"
+   },
+   "start": "2028-07-01",
+   "tbd": false,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2026-06-10",
+   "end": null,
+   "event": "MOBILIZE Ph3 (SOC-refractory) stopped for futility",
+   "id": "m-fdca7096f4",
+   "label": "Jun 10, 2026",
+   "lane": "cidp--riliprubart",
+   "region": "Global",
+   "src": {
+    "t": "Sanofi PR, MOBILIZE stopped (Jun 2026)",
+    "u": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-06-10-05-00-00-3309444"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "f"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": null,
+   "end": null,
+   "event": "VITALIZE Ph3 vs IVIg still listed in Sanofi's Q3 2026 pipeline; a CIDP US/EU item is flagged for 2027",
+   "id": "m-8391ab3cc8",
+   "label": "No date disclosed",
+   "lane": "cidp--riliprubart",
+   "region": "Global",
+   "src": {
+    "t": "Sanofi Q3 2026 results presentation (Oct 30, 2026)",
+    "u": "https://www.sanofi.com/assets/dotcom/content-app/events/quaterly-results/2026/2026-q3-2026-results/2026_10_30_Sanofi_Q3_2026_Results.pdf"
+   },
+   "start": null,
+   "tbd": true,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": null,
+   "end": "2027-12-31",
+   "event": "EMVIGORATE and EMNERGIZE Ph3 topline in CIDP; EMVIGORATE is head-to-head vs IVIg",
+   "id": "m-ef6158a4ac",
+   "label": "Expected 2H 2027",
+   "lane": "cidp--empasiprubart",
+   "region": "Global",
+   "src": {
+    "t": "argenx Q3 2026 results (Oct 22, 2026)",
+    "u": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html"
+   },
+   "start": "2027-07-01",
+   "tbd": false,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-12-07",
+   "date": "2026-12-02",
+   "end": null,
+   "event": "EMPASSION Ph3 (n=154) met primary endpoint: non-inferior to IVIg on grip strength (+18.82 kPa vs IVIg) and superior on all key secondaries incl. MMN-RODS; IV every 4 weeks; no filing date given",
+   "id": "m-a87198a35d",
+   "label": "Dec 2, 2026",
+   "lane": "mmn--empasiprubart",
+   "region": "Global",
+   "src": {
+    "t": "argenx Announces Positive Topline Results from Phase 3 EMPASSION Study of Empasiprubart in Multifocal Motor Neuropathy",
+    "u": "https://www.globenewswire.com/news-release/2026/12/02/3413643/0/en/argenx-announces-positive-topline-results-from-phase-3-empassion-study-of-empasiprubart-in-multifocal-motor-neuropathy.html"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "r"
+  },
+  {
+   "addedAt": "2026-12-14",
+   "date": "2026-12-09",
+   "end": null,
+   "event": "MoMeNtum Ph2 (n=46, vs placebo) positive: grip strength +20.7 kPa (300 mg SC Q2W) and +27.1 kPa (600 mg) over placebo; clinical deterioration 0/15 and 1/16 vs 9/15 on placebo.",
+   "id": "m-4b86fb8b4f",
+   "label": "Dec 9, 2026",
+   "lane": "mmn--claseprubart",
+   "region": "Global",
+   "src": {
+    "t": "Dianthus Therapeutics Announces Positive Data for Claseprubart From the Phase 2 MoMeNtum Trial in Multifocal Motor Neuropathy, With Statistically Significant Improvements in Grip Strength and Prevention of Clinical Deterioration",
+    "u": "https://dianthustx.gcs-web.com/news-releases/news-release-details/dianthus-therapeutics-announces-positive-data-claseprubart-phase"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "r"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2026-08-27",
+   "end": null,
+   "event": "FDA approval in adult DM, first oral DM drug; boxed warning",
+   "id": "m-d6a02535eb",
+   "label": "Aug 27, 2026",
+   "lane": "myositis-imnm-dm--brepocitinib",
+   "region": "US",
+   "src": {
+    "t": "FDA, Lisraya approval (Aug 2026)",
+    "u": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-drug-indicated-treat-dermatomyositis-adults"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "a"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2026-08-17",
+   "end": null,
+   "event": "ALKIVIA Ph3 met primary endpoint; IMNM p=0.0048, DM p=0.11",
+   "id": "m-cbee8cfa00",
+   "label": "Aug 17, 2026",
+   "lane": "myositis-imnm-dm--efgartigimod-sc",
+   "region": "Global",
+   "src": {
+    "t": "argenx PR, ALKIVIA topline (Aug 2026)",
+    "u": "https://argenx.com/news/2026/press-release-3345813"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "r"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": null,
+   "end": "2026-12-31",
+   "event": "sBLA for Vyvgart Hytrulo in IMNM (not DM), backed by FDA Breakthrough Therapy designation",
+   "id": "m-c3d8a288df",
+   "label": "Expected by YE 2026",
+   "lane": "myositis-imnm-dm--efgartigimod-sc",
+   "region": "US",
+   "src": {
+    "t": "argenx Q3 2026 results (Oct 22, 2026)",
+    "u": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html"
+   },
+   "start": "2026-10-22",
+   "tbd": false,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2026-01-08",
+   "end": null,
+   "event": "EMA MAA submitted; single IV infusion",
+   "id": "m-4aade87d12",
+   "label": "Jan 8, 2026",
+   "lane": "gbs--tanruprubart",
+   "region": "EU",
+   "src": {
+    "t": "Annexon PR, tanruprubart EMA MAA (Jan 2026)",
+    "u": "https://ir.annexonbio.com/news-releases/news-release-details/annexon-submits-tanruprubart-marketing-authorization-application"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "g"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2026-08-06",
+   "end": null,
+   "event": "First US/EU FORWARD cohort: all 10 patients responded within 1 week",
+   "id": "m-aad15be8cd",
+   "label": "Aug 6, 2026",
+   "lane": "gbs--tanruprubart",
+   "region": "Global",
+   "src": {
+    "t": "Annexon PR, FORWARD data, BLA targeted Q4 2026 (Aug 2026)",
+    "u": "https://www.globenewswire.com/news-release/2026/08/06/3340188/0/en/Annexon-Reports-First-U-S-and-European-Patient-Cohort-of-GBS-FORWARD-Study-Demonstrated-Rapid-Positive-Clinical-Responses-in-All-Tanruprubart-Treated-Patients-Within-One-Week.html"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "r"
+  },
+  {
+   "addedAt": "2026-12-22",
+   "date": null,
+   "end": "2027-03-31",
+   "event": "BLA submission, moved from Q4 2026 after an FDA meeting",
+   "id": "m-787d03fdd5",
+   "label": "Expected Q1 2027",
+   "lane": "gbs--tanruprubart",
+   "region": "US",
+   "src": {
+    "t": "Annexon Announces Positive Regulatory Developments with European CHMP and U.S. FDA for Tanruprubart in Guillain-Barre Syndrome",
+    "u": "https://finviz.com/news/432605/annexon-announces-positive-regulatory-developments-with-european-chmp-and-us-fda-for-tanruprubart-in-guillain-barre-syndrome"
+   },
+   "start": "2027-01-01",
+   "tbd": false,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-12-22",
+   "date": null,
+   "end": "2027-01-31",
+   "event": "CHMP final opinion after oral explanation; EC decision would follow",
+   "id": "m-8ef0bbd4f9",
+   "label": "CHMP opinion expected Jan 2027",
+   "lane": "gbs--tanruprubart",
+   "region": "EU",
+   "src": {
+    "t": "Annexon Announces Positive Regulatory Developments with European CHMP and U.S. FDA for Tanruprubart in Guillain-Barre Syndrome",
+    "u": "https://finviz.com/news/432605/annexon-announces-positive-regulatory-developments-with-european-chmp-and-us-fda-for-tanruprubart-in-guillain-barre-syndrome"
+   },
+   "start": "2027-01-01",
+   "tbd": false,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2025-12-15",
+   "end": null,
+   "event": "KYSA-8 registrational topline positive; single dose",
+   "id": "m-7ffd17dcf1",
+   "label": "Dec 15, 2025",
+   "lane": "stiff-person-syndrome--miv-cel-kyv-101",
+   "region": "Global",
+   "src": {
+    "t": "Kyverna PR, KYSA-8 topline (Dec 2025)",
+    "u": "https://ir.kyvernatx.com/news-releases/news-release-details/kyverna-therapeutics-announces-positive-topline-data"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "r"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2026-05-12",
+   "end": null,
+   "event": "Rolling BLA initiated, RMAT priority review sought",
+   "id": "m-5b4031c5c4",
+   "label": "May 2026",
+   "lane": "stiff-person-syndrome--miv-cel-kyv-101",
+   "region": "US",
+   "src": {
+    "t": "Kyverna PR, rolling BLA initiated (May 2026)",
+    "u": "https://ir.kyvernatx.com/news-releases/news-release-details/kyverna-therapeutics-announces-initiation-rolling-sps-bla"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "g"
+  },
+  {
+   "addedAt": "2026-12-02",
+   "date": "2026-11-12",
+   "end": null,
+   "event": "Rolling BLA completed with a request for priority review; company guides to a potential 2027 launch",
+   "id": "m-a2f8077674",
+   "label": "Nov 12, 2026",
+   "lane": "stiff-person-syndrome--miv-cel-kyv-101",
+   "region": "US",
+   "src": {
+    "t": "Kyverna announces completion of BLA submission for miv-cel in stiff person syndrome and reports Q3 2026 results",
+    "u": "https://finviz.com/news/421631/kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-cel-in-stiff-person-syndrome-and-reports-third-quarter-2026-financial-results"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "g"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2026-09-09",
+   "end": null,
+   "event": "FDA Priority Review of sBLA; EMA application validated",
+   "id": "m-4d470ca418",
+   "label": "Sep 9, 2026",
+   "lane": "mogad--satralizumab",
+   "region": "US",
+   "src": {
+    "t": "Genentech PR, Enspryng MOGAD Priority Review (Sep 2026)",
+    "u": "https://www.gene.com/media/press-releases/15124/2026-09-09/us-fda-grants-priority-review-for-genent"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "g"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": null,
+   "end": "2027-01-31",
+   "event": "FDA decision",
+   "id": "m-eed3100504",
+   "label": "Expected Jan 10, 2027",
+   "lane": "mogad--satralizumab",
+   "region": "US",
+   "src": {
+    "t": "Genentech PR, Enspryng MOGAD Priority Review (Sep 2026)",
+    "u": "https://www.gene.com/media/press-releases/15124/2026-09-09/us-fda-grants-priority-review-for-genent"
+   },
+   "start": "2027-01-01",
+   "tbd": false,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": null,
+   "end": "2027-09-30",
+   "event": "European Commission decision",
+   "id": "m-5cfeabc9ea",
+   "label": "Expected Q3 2027",
+   "lane": "mogad--satralizumab",
+   "region": "EU",
+   "src": {
+    "t": "Genentech PR, Enspryng MOGAD Priority Review (Sep 2026)",
+    "u": "https://www.gene.com/media/press-releases/15124/2026-09-09/us-fda-grants-priority-review-for-genent"
+   },
+   "start": "2027-07-01",
+   "tbd": false,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2026-09-22",
+   "end": null,
+   "event": "OASIZ 301 Ph3 met ESSDAI endpoint at wk 48",
+   "id": "m-54cc0ec5b1",
+   "label": "Sep 22, 2026",
+   "lane": "sj-gren-s-disease--dazodalibep",
+   "region": "Global",
+   "src": {
+    "t": "Amgen PR, OASIZ 301 topline (Sep 2026)",
+    "u": "https://www.prnewswire.com/news-releases/amgen-announces-positive-topline-phase-3-results-for-dazodalibep-in-moderate-to-severe-systemic-sjogrens-disease-302885422.html"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "r"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": null,
+   "end": "2026-12-31",
+   "event": "OASIZ 303 completion",
+   "id": "m-954dcbb25b",
+   "label": "Expected Q4 2026",
+   "lane": "sj-gren-s-disease--dazodalibep",
+   "region": "Global",
+   "src": {
+    "t": "Amgen PR, OASIZ 301 topline (Sep 2026)",
+    "u": "https://www.prnewswire.com/news-releases/amgen-announces-positive-topline-phase-3-results-for-dazodalibep-in-moderate-to-severe-systemic-sjogrens-disease-302885422.html"
+   },
+   "start": "2026-10-01",
+   "tbd": false,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2025-08-15",
+   "end": null,
+   "event": "Both NEPTUNUS Ph3 trials met primary endpoint",
+   "id": "m-f9d13f6f37",
+   "label": "2025",
+   "lane": "sj-gren-s-disease--ianalumab",
+   "region": "Global",
+   "src": {
+    "t": "Novartis PR, ianalumab Sjögren's Ph3",
+    "u": "https://www.novartis.com/news/media-releases/novartis-announces-both-ianalumab-phase-iii-clinical-trials-met-primary-endpoint-patients-sjogrens-disease"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "r"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": null,
+   "end": "2027-12-31",
+   "event": "UNITY Ph3 readout in Sjögren's",
+   "id": "m-8e13f28c7a",
+   "label": "Expected 2H 2027",
+   "lane": "sj-gren-s-disease--efgartigimod-sc",
+   "region": "Global",
+   "src": {
+    "t": "argenx half-year report 2026 (SEC 6-K)",
+    "u": "https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000033/argx-20260630_d2.htm"
+   },
+   "start": "2027-07-01",
+   "tbd": false,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2025-03-18",
+   "end": null,
+   "event": "FDA Fast Track (adds to Breakthrough, Nov 2024)",
+   "id": "m-b25cd2b2bc",
+   "label": "Mar 18, 2025",
+   "lane": "sj-gren-s-disease--nipocalimab",
+   "region": "US",
+   "src": {
+    "t": "J&J PR, nipocalimab Sjögren's Fast Track (Mar 2025)",
+    "u": "https://www.prnewswire.com/news-releases/nipocalimab-the-first-and-only-investigational-treatment-to-be-granted-us-fda-breakthrough-therapy-designation-for-the-treatment-of-adults-with-moderate-to-severe-sjogrens-disease-has-now-received-fast-track-designation-302404447.html"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "g"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": null,
+   "end": null,
+   "event": "DAFFODIL Ph3 ongoing",
+   "id": "m-ecc21adaee",
+   "label": "No date disclosed",
+   "lane": "sj-gren-s-disease--nipocalimab",
+   "region": "Global",
+   "src": {
+    "t": "J&J PR, nipocalimab Sjögren's Fast Track (Mar 2025)",
+    "u": "https://www.prnewswire.com/news-releases/nipocalimab-the-first-and-only-investigational-treatment-to-be-granted-us-fda-breakthrough-therapy-designation-for-the-treatment-of-adults-with-moderate-to-severe-sjogrens-disease-has-now-received-fast-track-designation-302404447.html"
+   },
+   "start": null,
+   "tbd": true,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2025-08-29",
+   "end": null,
+   "event": "FDA approval, persistent or chronic ITP after prior therapy",
+   "id": "m-a590b5639f",
+   "label": "Aug 29, 2025",
+   "lane": "itp--rilzabrutinib",
+   "region": "US",
+   "src": {
+    "t": "FDA Drug Trials Snapshot, Wayrilz",
+    "u": "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-wayrilz"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "a"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2025-12-23",
+   "end": null,
+   "event": "EU approval in ITP",
+   "id": "m-a09cae2018",
+   "label": "Dec 2025",
+   "lane": "itp--rilzabrutinib",
+   "region": "EU",
+   "src": {
+    "t": "Rare Disease Advisor, Wayrilz EU approval",
+    "u": "https://www.rarediseaseadvisor.com/therapies/wayrilz-rilzabrutinib-itp/"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "a"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": "2026-06-23",
+   "end": null,
+   "event": "Japan MHLW approval, persistent or chronic ITP with inadequate response to other treatments",
+   "id": "m-1420c7cc56",
+   "label": "Jun 23, 2026",
+   "lane": "itp--rilzabrutinib",
+   "region": "JP",
+   "src": {
+    "t": "Sanofi PR, Wayrilz approved in Japan for ITP (Jun 23, 2026)",
+    "u": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-06-23-05-15-00-3315701"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "a"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": null,
+   "end": "2027-06-30",
+   "event": "ADVANCE-NEXT Ph3 topline in primary ITP (slipped from the 4Q 2026 ADVANCE guidance); already approved for ITP in Japan",
+   "id": "m-dfcab1638d",
+   "label": "Expected 1H 2027",
+   "lane": "itp--efgartigimod-iv",
+   "region": "Global",
+   "src": {
+    "t": "argenx Q3 2026 results (Oct 22, 2026)",
+    "u": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html"
+   },
+   "start": "2027-01-01",
+   "tbd": false,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2025-12-09",
+   "end": null,
+   "event": "VAYHIT2 Ph3 published in NEJM, ASH 2025",
+   "id": "m-77e914a2bd",
+   "label": "Dec 2025",
+   "lane": "itp--ianalumab",
+   "region": "Global",
+   "src": {
+    "t": "NEJM, ianalumab plus eltrombopag in ITP (VAYHIT2)",
+    "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2515168"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "r"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2026-08-19",
+   "end": null,
+   "event": "Initial therapy: rituximab or TPO-RA plus steroids favored over steroids alone",
+   "id": "m-a0f6ff6ef6",
+   "label": "Aug 2026",
+   "lane": "itp--ash-guideline",
+   "region": "US",
+   "src": {
+    "t": "ASH 2026 ITP guideline, Blood Advances",
+    "u": "https://doi.org/10.1182/bloodadvances.2026021269"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "s"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2024-03-15",
+   "end": null,
+   "event": "FDA Fast Track in FNAIT",
+   "id": "m-f8206c866a",
+   "label": "Mar 2024",
+   "lane": "fnait--nipocalimab",
+   "region": "US",
+   "src": {
+    "t": "J&J PR, Imaavy wAIHA approval (Aug 2026)",
+    "u": "https://www.jnj.com/media-center/press-releases/fda-approves-imaavy-nipocalimab-aahu-as-first-ever-treatment-for-warm-autoimmune-hemolytic-anemia-waiha-representing-a-landmark-advancement-for-patients"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "g"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2025-04-15",
+   "end": null,
+   "event": "EMA orphan designation in FNAIT",
+   "id": "m-4e43a39800",
+   "label": "Apr 2025",
+   "lane": "fnait--nipocalimab",
+   "region": "EU",
+   "src": {
+    "t": "J&J PR, Imaavy wAIHA approval (Aug 2026)",
+    "u": "https://www.jnj.com/media-center/press-releases/fda-approves-imaavy-nipocalimab-aahu-as-first-ever-treatment-for-warm-autoimmune-hemolytic-anemia-waiha-representing-a-landmark-advancement-for-patients"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "g"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": null,
+   "end": null,
+   "event": "FREESIA-3 Ph3: head-to-head vs weekly IVIG + prednisone",
+   "id": "m-60115ae563",
+   "label": "No date disclosed",
+   "lane": "fnait--nipocalimab",
+   "region": "Global",
+   "src": {
+    "t": "FREESIA-3 design (nipocalimab vs IVIG + prednisone), PMC",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13345697/"
+   },
+   "start": null,
+   "tbd": true,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2024-02-15",
+   "end": null,
+   "event": "FDA Breakthrough Therapy in severe HDFN",
+   "id": "m-7a19292435",
+   "label": "Feb 2024",
+   "lane": "hdfn--nipocalimab",
+   "region": "US",
+   "src": {
+    "t": "J&J PR, nipocalimab HDFN Breakthrough",
+    "u": "https://www.jnj.com/media-center/press-releases/johnson-johnsons-nipocalimab-granted-u-s-fda-breakthrough-therapy-designation-for-the-treatment-of-individuals-at-high-risk-for-severe-hemolytic-disease-of-the-fetus-and-newborn-hdfn"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "g"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": null,
+   "end": null,
+   "event": "AZALEA Ph3 enrolling",
+   "id": "m-937e8184b5",
+   "label": "No date disclosed",
+   "lane": "hdfn--nipocalimab",
+   "region": "Global",
+   "src": {
+    "t": "Drugs.com, Imaavy approval history and pipeline",
+    "u": "https://www.drugs.com/history/imaavy.html"
+   },
+   "start": null,
+   "tbd": true,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2026-04-27",
+   "end": null,
+   "event": "Priority Review granted",
+   "id": "m-4e9e456e08",
+   "label": "Q2 2026",
+   "lane": "waiha--nipocalimab",
+   "region": "US",
+   "src": {
+    "t": "J&J PR, Imaavy wAIHA approval (Aug 2026)",
+    "u": "https://www.jnj.com/media-center/press-releases/fda-approves-imaavy-nipocalimab-aahu-as-first-ever-treatment-for-warm-autoimmune-hemolytic-anemia-waiha-representing-a-landmark-advancement-for-patients"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "g"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2026-06-12",
+   "end": null,
+   "event": "ENERGY Ph2/3 full results at EHA 2026",
+   "id": "m-60721b07fb",
+   "label": "Jun 2026",
+   "lane": "waiha--nipocalimab",
+   "region": "Global",
+   "src": {
+    "t": "J&J PR, Imaavy wAIHA approval (Aug 2026)",
+    "u": "https://www.jnj.com/media-center/press-releases/fda-approves-imaavy-nipocalimab-aahu-as-first-ever-treatment-for-warm-autoimmune-hemolytic-anemia-waiha-representing-a-landmark-advancement-for-patients"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "r"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2026-08-24",
+   "end": null,
+   "event": "FDA approval, steroid-exposed, age 12+",
+   "id": "m-361f0c28b8",
+   "label": "Aug 24, 2026",
+   "lane": "waiha--nipocalimab",
+   "region": "US",
+   "src": {
+    "t": "J&J PR, Imaavy wAIHA approval (Aug 2026)",
+    "u": "https://www.jnj.com/media-center/press-releases/fda-approves-imaavy-nipocalimab-aahu-as-first-ever-treatment-for-warm-autoimmune-hemolytic-anemia-waiha-representing-a-landmark-advancement-for-patients"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "a"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2026-02-09",
+   "end": null,
+   "event": "FDA Breakthrough Therapy; also orphan in Japan",
+   "id": "m-1b56e50f83",
+   "label": "Feb 9, 2026",
+   "lane": "waiha--rilzabrutinib",
+   "region": "US",
+   "src": {
+    "t": "Sanofi PR, rilzabrutinib wAIHA Breakthrough (Feb 2026)",
+    "u": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-02-09-06-00-00-3234232"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "g"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": null,
+   "end": null,
+   "event": "LUMINA 3 Ph3 ongoing",
+   "id": "m-690674d853",
+   "label": "No date disclosed",
+   "lane": "waiha--rilzabrutinib",
+   "region": "Global",
+   "src": {
+    "t": "LUMINA 3 Ph3 design, Blood abstract",
+    "u": "https://www.sciencedirect.com/science/article/pii/S0006497125038704"
+   },
+   "start": null,
+   "tbd": true,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2026-03-04",
+   "end": null,
+   "event": "BLA accepted, PDUFA set. Conditionally approved in EU since 2020",
+   "id": "m-d914054884",
+   "label": "Mar 4, 2026",
+   "lane": "transplant-desensitization--imlifidase",
+   "region": "US",
+   "src": {
+    "t": "Hansa PR, imlifidase PDUFA Dec 19 2026 (Mar 2026)",
+    "u": "https://www.hansabiopharma.com/media/press-releases/2026/pdufa-action-date-for-hansa-biopharmas-imlifidase-bla-set-for-december-19-2026/"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "g"
+  },
+  {
+   "addedAt": "2026-12-22",
+   "date": "2026-12-18",
+   "end": null,
+   "event": "FDA Complete Response Letter citing CGMP deficiencies at a third-party manufacturing facility; no clinical deficiencies and no new studies requested; Hansa to request a Type A meeting, resubmission not dated",
+   "id": "m-98dbb48516",
+   "label": "Dec 18, 2026",
+   "lane": "transplant-desensitization--imlifidase",
+   "region": "US",
+   "src": {
+    "t": "Hansa Biopharma receives Complete Response Letter from FDA regarding imlifidase for the desensitization of highly sensitized kidney transplant patients",
+    "u": "https://www.inderes.fi/en/releases/hansa-biopharma-ab-hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "f"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2025-04-03",
+   "end": null,
+   "event": "FDA approval, first IgG4-RD therapy",
+   "id": "m-4b2d1f266a",
+   "label": "Apr 2025",
+   "lane": "igg4-related-disease--inebilizumab",
+   "region": "US",
+   "src": {
+    "t": "Amgen proxy filing, Uplizna IgG4-RD approval Apr 2025 (SEC)",
+    "u": "https://www.sec.gov/Archives/edgar/data/318154/000095017025055585/amgn_issgl_defa_14a_2025.htm"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "a"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2026-05-07",
+   "end": null,
+   "event": "Q1 2026: IG +15.3% cc",
+   "id": "m-de94d4d381",
+   "label": "May 7, 2026",
+   "lane": "total-ig-market--ig-demand-signal",
+   "region": "Global",
+   "src": {
+    "t": "Grifols Q1 2026 results, SEC 6-K",
+    "u": "https://www.sec.gov/Archives/edgar/data/1438569/000110465926056966/tm2613942d1_6k.htm"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "s"
+  },
+  {
+   "addedAt": "2026-09-22",
+   "date": "2026-07-28",
+   "end": null,
+   "event": "H1 2026: IG +12.8% cc",
+   "id": "m-31f3e30988",
+   "label": "Jul 28, 2026",
+   "lane": "total-ig-market--ig-demand-signal",
+   "region": "Global",
+   "src": {
+    "t": "Grifols H1 2026 results PR",
+    "u": "https://www.grifols.com/documents/3625622/8719483/pr-20260728-en.pdf/117541df-6776-14df-959a-43992e42e21f?t=1785251827065"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "s"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": "2026-11-07",
+   "end": null,
+   "event": "ALKIVIA full data, ACR 2026 late-breaker: overall TIS +15.4 vs placebo at wk 52 (p=0.0011); IMNM +14.8 (p=0.0048); DM +14.5 (p=0.11, not significant)",
+   "id": "m-1d35736e50",
+   "label": "Nov 7, 2026",
+   "lane": "myositis-imnm-dm--efgartigimod-sc",
+   "region": "Global",
+   "src": {
+    "t": "argenx PR, ALKIVIA at ACR Convergence 2026 (Nov 7, 2026)",
+    "u": "https://www.biospace.com/press-releases/argenx-presents-phase-3-alkivia-data-at-acr-convergence-2026-showing-rapid-and-sustained-improvement-with-efgartigimod-in-autoimmune-myositis"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "r"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": null,
+   "end": null,
+   "event": "Additional registrational study planned in DM",
+   "id": "m-8aa3f6386c",
+   "label": "No date disclosed",
+   "lane": "myositis-imnm-dm--efgartigimod-sc",
+   "region": "Global",
+   "src": {
+    "t": "argenx Q3 2026 results (Oct 22, 2026)",
+    "u": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html"
+   },
+   "start": null,
+   "tbd": true,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": "2026-10-22",
+   "end": null,
+   "event": "sBLA submitted for Vyvgart in ocular myasthenia gravis",
+   "id": "m-4e927aee1e",
+   "label": "Oct 2026",
+   "lane": "gmg--efgartigimod",
+   "region": "US",
+   "src": {
+    "t": "argenx Q3 2026 results (Oct 22, 2026)",
+    "u": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "g"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": null,
+   "end": "2027-02-28",
+   "event": "FDA action date, pediatric gMG sBLA (priority review)",
+   "id": "m-2f7abe3c6b",
+   "label": "Expected Feb 2027",
+   "lane": "gmg--efgartigimod",
+   "region": "US",
+   "src": {
+    "t": "argenx Q3 2026 results (Oct 22, 2026)",
+    "u": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html"
+   },
+   "start": "2027-02-01",
+   "tbd": false,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": "2026-10-22",
+   "end": null,
+   "event": "Global product net sales $1.7B in Q3 2026, +54% year over year (all Vyvgart indications)",
+   "id": "m-d6058a5742",
+   "label": "Q3 2026",
+   "lane": "gmg--efgartigimod",
+   "region": "Global",
+   "src": {
+    "t": "argenx Q3 2026 results (Oct 22, 2026)",
+    "u": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "s"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": null,
+   "end": "2027-12-31",
+   "event": "Vyvgart Hytrulo autoinjector launch",
+   "id": "m-51eef93c48",
+   "label": "Expected 2H 2027",
+   "lane": "cidp--efgartigimod-sc",
+   "region": "US",
+   "src": {
+    "t": "argenx Q3 2026 results (Oct 22, 2026)",
+    "u": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html"
+   },
+   "start": "2027-07-01",
+   "tbd": false,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-12-14",
+   "date": null,
+   "end": "2027-12-31",
+   "event": "Ph3 in MMN to start, head-to-head vs IVIg, 300 mg SC every 2 weeks.",
+   "id": "m-e16a5913eb",
+   "label": "Expected 2027",
+   "lane": "mmn--claseprubart",
+   "region": "Global",
+   "src": {
+    "t": "Dianthus Therapeutics Announces Positive Data for Claseprubart From the Phase 2 MoMeNtum Trial in Multifocal Motor Neuropathy",
+    "u": "https://dianthustx.gcs-web.com/news-releases/news-release-details/dianthus-therapeutics-announces-positive-data-claseprubart-phase"
+   },
+   "start": "2027-01-01",
+   "tbd": false,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": null,
+   "end": "2027-12-31",
+   "event": "CAPTIVATE Part A topline (open-label, fewer than 200 participants)",
+   "id": "m-2b86bd667b",
+   "label": "Expected by YE 2027",
+   "lane": "cidp--claseprubart",
+   "region": "Global",
+   "src": {
+    "t": "Dianthus Q3 2026 results (SEC 8-K, Nov 4, 2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/0001690585/000169058526000039/dnth-ex99_1.htm"
+   },
+   "start": "2027-07-01",
+   "tbd": false,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": "2026-01-21",
+   "end": null,
+   "event": "FDA Breakthrough Therapy designation in Sjögren's",
+   "id": "m-d33e04aa78",
+   "label": "Jan 2026",
+   "lane": "sj-gren-s-disease--ianalumab",
+   "region": "US",
+   "src": {
+    "t": "Healio, ianalumab Breakthrough designation (Jan 21, 2026)",
+    "u": "https://www.healio.com/news/rheumatology/20260121/fda-grants-breakthrough-designation-to-ianalumab-for-sjgrens-disease"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "g"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": "2026-03-31",
+   "end": null,
+   "event": "Filings completed in US, EU and Japan for Sjögren's",
+   "id": "m-3a683dd0e5",
+   "label": "Q1 2026",
+   "lane": "sj-gren-s-disease--ianalumab",
+   "region": "Global",
+   "src": {
+    "t": "Novartis Q3 2026 interim report (SEC 6-K)",
+    "u": "https://www.sec.gov/Archives/edgar/data/0001114448/000111444826000014/a261027-99_2.htm"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "g"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": null,
+   "end": null,
+   "event": "EC decision pending (Novartis lists it as awaiting decision)",
+   "id": "m-04846d026e",
+   "label": "No date disclosed",
+   "lane": "sj-gren-s-disease--ianalumab",
+   "region": "EU",
+   "src": {
+    "t": "Novartis Q3 2026 interim report (SEC 6-K)",
+    "u": "https://www.sec.gov/Archives/edgar/data/0001114448/000111444826000014/a261027-99_2.htm"
+   },
+   "start": null,
+   "tbd": true,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": null,
+   "end": "2027-12-31",
+   "event": "First filings in 1L and 2L ITP",
+   "id": "m-64a92dcb93",
+   "label": "Expected 2027",
+   "lane": "itp--ianalumab",
+   "region": "Global",
+   "src": {
+    "t": "Novartis Q3 2026 interim report (SEC 6-K)",
+    "u": "https://www.sec.gov/Archives/edgar/data/0001114448/000111444826000014/a261027-99_2.htm"
+   },
+   "start": "2027-01-01",
+   "tbd": false,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": "2026-11-11",
+   "end": null,
+   "event": "OASIZ-301 full data, ACR 2026 late-breaker: ESSDAI −5.6 vs −3.8 (1,500 mg q4w, p<0.001) and −5.2 (3,000 mg q12w, p=0.010); no filing timeline given",
+   "id": "m-23dfb5cca4",
+   "label": "Nov 11, 2026",
+   "lane": "sj-gren-s-disease--dazodalibep",
+   "region": "Global",
+   "src": {
+    "t": "Amgen PR, OASIZ-301 full results (Nov 11, 2026)",
+    "u": "https://www.biospace.com/press-releases/amgen-announces-positive-phase-3-results-for-dazodalibep-in-sjogrens-disease"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "r"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": "2026-10-22",
+   "end": null,
+   "event": "SPIREA Ph2 (n=33), ACR 2026 abstract: 59.1% vs 36.4% met composite endpoint at wk 52; numerically higher, no p-value reported",
+   "id": "m-3cda413d21",
+   "label": "Oct 2026",
+   "lane": "myositis-imnm-dm--nipocalimab",
+   "region": "Global",
+   "src": {
+    "t": "ACR 2026 abstract, SPIREA through 52 weeks",
+    "u": "https://acrabstracts.org/abstract/efficacy-and-safety-of-nipocalimab-in-participants-with-idiopathic-inflammatory-myopathies-results-from-the-phase-2-spirea-trial-through-52-weeks/"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "r"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": "2026-09-24",
+   "end": null,
+   "event": "KYSA-8 one-year data: walking speed (T25FW) improved 49% at month 12; 92% off chronic immunotherapy",
+   "id": "m-169c633cb2",
+   "label": "Sep 24, 2026",
+   "lane": "stiff-person-syndrome--miv-cel-kyv-101",
+   "region": "Global",
+   "src": {
+    "t": "CGTLive, miv-cel 1-year data (Sep 24, 2026)",
+    "u": "https://www.cgtlive.com/view/mivocabtagene-autoleucel-shows-durable-1-year-benefit-in-sps-gmg"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "r"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": null,
+   "end": "2027-12-31",
+   "event": "Potential US commercial launch",
+   "id": "m-7d8554f639",
+   "label": "Expected 2027",
+   "lane": "stiff-person-syndrome--miv-cel-kyv-101",
+   "region": "US",
+   "src": {
+    "t": "Kyverna Q2 2026 results (SEC 8-K)",
+    "u": "https://www.sec.gov/Archives/edgar/data/0001994702/000119312526344572/kytx-ex99_1.htm"
+   },
+   "start": "2027-01-01",
+   "tbd": false,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": "2026-10-21",
+   "end": null,
+   "event": "FDA approval of Zilbrysq autoinjector; commercial availability expected Q1 2027",
+   "id": "m-8815489989",
+   "label": "Oct 2026",
+   "lane": "gmg--zilucoplan",
+   "region": "US",
+   "src": {
+    "t": "Healio, Zilbrysq autoinjector approval (Oct 21, 2026)",
+    "u": "https://www.healio.com/news/neurology/20261021/fda-approves-zilbrysq-autoinjector-for-generalized-myasthenia-gravis"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "a"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": "2026-11-09",
+   "end": null,
+   "event": "$31.0M net product revenue in the first 5 weeks of US launch",
+   "id": "m-9483b8b7bd",
+   "label": "Nov 9, 2026",
+   "lane": "myositis-imnm-dm--brepocitinib",
+   "region": "US",
+   "src": {
+    "t": "Roivant FQ2 2026 results (Nov 9, 2026)",
+    "u": "https://www.globenewswire.com/news-release/2026/11/09/3398229/34323/en/roivant-reports-financial-results-for-the-second-quarter-ended-september-30-2026-and-provides-business-update.html"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "s"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": "2026-11-02",
+   "end": null,
+   "event": "Q3 2026: IG +11.3% cc (9M +12.3%); SCIG +40.3% cc in the quarter",
+   "id": "m-6d3a73e541",
+   "label": "Nov 2, 2026",
+   "lane": "total-ig-market--ig-demand-signal",
+   "region": "Global",
+   "src": {
+    "t": "Grifols Q3 2026 results (SEC 6-K)",
+    "u": "https://www.sec.gov/Archives/edgar/data/0001438569/000110465926121154/tm2628724d1_6k.htm"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "s"
+  },
+  {
+   "addedAt": "2026-11-11",
+   "date": null,
+   "end": null,
+   "event": "RILIEF Ph3 in IgG4-RD ongoing; orphan designation in US, EU and JP",
+   "id": "m-3b56de0d",
+   "label": "No date disclosed",
+   "lane": "igg4-related-disease--rilzabrutinib",
+   "region": "Global",
+   "src": {
+    "t": "Sanofi Q3 2026 results presentation (Oct 30, 2026)",
+    "u": "https://www.sanofi.com/assets/dotcom/content-app/events/quaterly-results/2026/2026-q3-2026-results/2026_10_30_Sanofi_Q3_2026_Results.pdf"
+   },
+   "start": null,
+   "tbd": true,
+   "type": "x"
+  },
+  {
+   "addedAt": "2026-12-02",
+   "date": "2026-11-16",
+   "end": null,
+   "event": "EC approval as add-on to standard therapy, AChR+ adults; Japan also approved (date not disclosed)",
+   "id": "m-3ce6c1eb",
+   "label": "Nov 2026",
+   "lane": "gmg--gefurulimab",
+   "region": "EU",
+   "src": {
+    "t": "Klygefa (gefurulimab) approved in the US",
+    "u": "https://www.sec.gov/Archives/edgar/data/0000901832/000165495426009808/a2301d.htm"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "a"
+  },
+  {
+   "addedAt": "2026-12-02",
+   "date": "2026-11-16",
+   "end": null,
+   "event": "FDA approval as Klygefa, AChR+ adults; once-weekly SC self-administered autoinjector",
+   "id": "m-a0117787",
+   "label": "Nov 16, 2026",
+   "lane": "gmg--gefurulimab",
+   "region": "US",
+   "src": {
+    "t": "Klygefa (gefurulimab) approved in the US",
+    "u": "https://www.sec.gov/Archives/edgar/data/0000901832/000165495426009808/a2301d.htm"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "a"
+  },
+  {
+   "addedAt": "2026-12-22",
+   "date": "2026-12-15",
+   "end": null,
+   "event": "FDA approval as Khondaya, adults with severe Sjögren's disease; SC every 4 weeks",
+   "id": "m-715ab7f8",
+   "label": "Dec 15, 2026",
+   "lane": "sj-gren-s-disease--ianalumab",
+   "region": "US",
+   "src": {
+    "t": "FDA Approves First Treatment for Severe Sjögren's Disease, a Chronic Autoimmune Condition",
+    "u": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "a"
+  },
+  {
+   "addedAt": "2026-12-22",
+   "date": "2026-12-15",
+   "end": null,
+   "event": "FDA accepted the BLA with Priority Review",
+   "id": "m-5f8746f0",
+   "label": "Dec 15, 2026",
+   "lane": "stiff-person-syndrome--miv-cel-kyv-101",
+   "region": "US",
+   "src": {
+    "t": "Kyverna Therapeutics Announces FDA Acceptance and Priority Review of BLA for Miv-cel in Stiff Person Syndrome",
+    "u": "https://finviz.com/news/433661/kyverna-therapeutics-announces-fda-acceptance-and-priority-review-of-bla-for-miv-cel-in-stiff-person-syndrome"
+   },
+   "start": null,
+   "tbd": false,
+   "type": "g"
+  },
+  {
+   "addedAt": "2026-12-22",
+   "date": null,
+   "end": "2027-06-15",
+   "event": "FDA PDUFA date; company targets US launch shortly after approval",
+   "id": "m-5045e275",
+   "label": "Expected Jun 15, 2027",
+   "lane": "stiff-person-syndrome--miv-cel-kyv-101",
+   "region": "US",
+   "src": {
+    "t": "Kyverna Therapeutics Announces FDA Acceptance and Priority Review of BLA for Miv-cel in Stiff Person Syndrome",
+    "u": "https://finviz.com/news/433661/kyverna-therapeutics-announces-fda-acceptance-and-priority-review-of-bla-for-miv-cel-in-stiff-person-syndrome"
+   },
+   "start": "2027-06-15",
+   "tbd": false,
+   "type": "x"
+  }
+ ],
+ "schema": 1,
+ "updatedAt": "2026-12-22"
+}
